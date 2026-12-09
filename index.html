@@ -3053,9 +3053,9 @@
                   {filter === "all" && !query && !week ? "단어장을 전체 삭제할까요?" : `${scopeLabel} 단어를 삭제할까요?`}
                 </div>
                 <div className="sheet-desc">
-                  {filter === "all" && !query
-                    ? `모은 단어 ${total}개와 학습 진행 상황이 모두 삭제됩니다. 되돌릴 수 없어요.`
-                    : `현재 목록에 보이는 ${entries.length}개 단어만 삭제됩니다 (${filterLabel}). 되돌릴 수 없어요.`}
+                  {filter === "all" && !query && !week
+                    ? `모은 단어 ${total}개와 각 단어의 학습 상황이 모두 삭제됩니다. 되돌릴 수 없어요.`
+                    : `현재 목록에 보이는 ${entries.length}개 단어만 삭제됩니다 (${scopeLabel}). 되돌릴 수 없어요.`}
                 </div>
                 <div className="sheet-actions">
                   <button className="btn ghost" onClick={() => setConfirmClearAll(false)}>취소</button>
