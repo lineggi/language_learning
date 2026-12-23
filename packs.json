@@ -1,5 +1,1291 @@
 [
   {
+    "id": "cd-2026-12-23-1",
+    "date": "2026-12-23",
+    "rank": 1,
+    "category": "crypto",
+    "reads": "Crypto #1",
+    "hook": "스테이블코인 발행사 써클이 3억 달러 규모의 딜을 통해 주식 및 원유 등 실물 자산 파생상품 거래 시장에 진출합니다.",
+    "url": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
+    "title": "Circle Expands Into Crypto-Style Derivatives Trading",
+    "source": "Daybreak Wire (based on CoinDesk)",
+    "passage": "Circle recently announced a major deal worth three hundred million dollars. The prominent stablecoin issuer wants to capture new revenue streams beyond USDC. This strategic acquisition targets the booming market for round-the-clock trading. Traders can access financial derivatives linked to various global commodities and stocks. Traditional finance assets are increasingly merging with fast digital settlement rails. Market participants demand continuous access to price movements without standard market closures. Such expansion helps the firm diversify risks in a competitive ecosystem. Other crypto players will likely follow this bold diversification strategy soon.",
+    "sentences": [
+      {
+        "en": "Circle recently announced a major deal worth three hundred million dollars.",
+        "ko": "써클은 최근 3억 달러 가치의 주요 계약을 발표했습니다."
+      },
+      {
+        "en": "The prominent stablecoin issuer wants to capture new revenue streams beyond USDC.",
+        "ko": "저명한 스테이블코인 발행사는 USDC를 넘어 새로운 수익원을 확보하고자 합니다."
+      },
+      {
+        "en": "This strategic acquisition targets the booming market for round-the-clock trading.",
+        "ko": "이번 전략적 인수는 연중무휴 거래가 이루어지는 호황 시장을 겨냥합니다."
+      },
+      {
+        "en": "Traders can access financial derivatives linked to various global commodities and stocks.",
+        "ko": "트레이더들은 다양한 글로벌 원자재 및 주식과 연계된 금융 파생상품에 접근할 수 있습니다."
+      },
+      {
+        "en": "Traditional finance assets are increasingly merging with fast digital settlement rails.",
+        "ko": "전통 금융 자산은 빠른 디지털 결제 인프라와 점점 더 융합되고 있습니다."
+      },
+      {
+        "en": "Market participants demand continuous access to price movements without standard market closures.",
+        "ko": "시장 참여자들은 표준적인 시장 마감 없이 가격 변동에 대한 지속적인 접근을 요구합니다."
+      },
+      {
+        "en": "Such expansion helps the firm diversify risks in a competitive ecosystem.",
+        "ko": "이러한 확장은 기업이 경쟁이 치열한 생태계에서 위험을 분산하는 데 도움이 됩니다."
+      },
+      {
+        "en": "Other crypto players will likely follow this bold diversification strategy soon.",
+        "ko": "다른 암호화폐 주체들도 곧 이러한 대담한 다각화 전략을 따를 가능성이 높습니다."
+      }
+    ],
+    "glossary": {
+      "issuer": {
+        "meaning": "an organization that creates and releases financial instruments into the public market",
+        "pos": "noun"
+      },
+      "revenue": {
+        "meaning": "the total amount of income brought into a business through normal operations",
+        "pos": "noun"
+      },
+      "acquisition": {
+        "meaning": "an action of purchasing another company or a significant business asset",
+        "pos": "noun"
+      },
+      "booming": {
+        "meaning": "experiencing a period of rapid economic growth and high activity levels",
+        "pos": "adjective"
+      },
+      "derivatives": {
+        "meaning": "financial contracts whose value depends on the performance of underlying assets",
+        "pos": "noun"
+      },
+      "commodities": {
+        "meaning": "basic raw materials and agricultural products traded on large global exchanges",
+        "pos": "noun"
+      },
+      "settlement": {
+        "meaning": "the final completion of a trade where payment and assets change hands",
+        "pos": "noun"
+      },
+      "continuous": {
+        "meaning": "forming an unbroken whole without any interruption or pause over time",
+        "pos": "adjective"
+      },
+      "diversify": {
+        "meaning": "to expand business operations into varied fields to reduce overall financial exposure",
+        "pos": "verb"
+      },
+      "ecosystem": {
+        "meaning": "a complex network of connected businesses and developers operating within a sector",
+        "pos": "noun"
+      },
+      "prominent": {
+        "meaning": "important, famous, and well-recognized by people within a specific industry",
+        "pos": "adjective"
+      },
+      "strategic": {
+        "meaning": "carefully designed to achieve a long-term goal or major business objective",
+        "pos": "adjective"
+      },
+      "linked": {
+        "meaning": "connected or related to something else in a direct structural manner",
+        "pos": "adjective"
+      },
+      "merging": {
+        "meaning": "combining two or more separate entities into a single unified whole",
+        "pos": "verb"
+      },
+      "participants": {
+        "meaning": "individuals or organizations taking active part in an event or activity",
+        "pos": "noun"
+      },
+      "closures": {
+        "meaning": "acts of shutting a facility or market so that no operations occur",
+        "pos": "noun"
+      },
+      "exposure": {
+        "meaning": "the state of being vulnerable or subjected to potential financial risk",
+        "pos": "noun"
+      },
+      "following": {
+        "meaning": "coming directly after someone or something else in order or time",
+        "pos": "preposition"
+      },
+      "announced": {
+        "meaning": "made a formal public statement about a future plan or intention",
+        "pos": "verb"
+      },
+      "global": {
+        "meaning": "relating to the whole world on a wide international scale",
+        "pos": "adjective"
+      },
+      "financial": {
+        "meaning": "connected with money management, banking, investments, and economic resources",
+        "pos": "adjective"
+      },
+      "market": {
+        "meaning": "a regular gathering of people for the purchase and sale of provisions",
+        "pos": "noun"
+      }
+    },
+    "questions": [
+      "How much money is involved in Circle's recent Variational deal?",
+      "What does the word 'issuer' mean in the context of stablecoins and finance?",
+      "Why do you think stablecoin issuers are expanding into traditional asset derivatives?"
+    ],
+    "modelAnswers": [
+      "The deal is worth $300 million.",
+      "An issuer is an organization or entity that creates and distributes financial products or digital currency into the market.",
+      "Expanding into derivatives helps stablecoin issuers capture new revenue streams and reduce dependency on a single product while meeting growing demand for round-the-clock asset trading."
+    ]
+  },
+  {
+    "id": "cd-2026-12-23-2",
+    "date": "2026-12-23",
+    "rank": 2,
+    "category": "crypto",
+    "reads": "Crypto #2",
+    "hook": "자산 운용사 반에크가 슈퍼스테이트와 손잡고 이더리움 기반 토큰화 머니마켓펀드를 출시하여 디지털 달러 백업 자산 관리에 나섭니다.",
+    "url": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
+    "title": "VanEck Launches Tokenized Money Market Fund on Ethereum",
+    "source": "Daybreak Wire (based on CoinDesk)",
+    "passage": "VanEck recently introduced a brand new tokenized money market fund. This financial vehicle issues digital shares directly on the Ethereum blockchain. The asset manager collaborates closely with Superstate for this innovative project. Many fintech startups and stablecoin issuers require secure backing assets. Traditional financial firms want to capture a share of digital dollar reserves. Tokenized funds offer faster redemption cycles compared to legacy banking systems. On-chain treasury instruments provide transparent yield generation for corporate holders. Such integration bridges the gap between traditional yields and decentralized finance.",
+    "sentences": [
+      {
+        "en": "VanEck recently introduced a brand new tokenized money market fund.",
+        "ko": "반에크는 최근 완전히 새로운 토큰화 머니마켓펀드를 선보였습니다."
+      },
+      {
+        "en": "This financial vehicle issues digital shares directly on the Ethereum blockchain.",
+        "ko": "이 금융 상품은 이더리움 블록체인 상에서 직접 디지털 주식을 발행합니다."
+      },
+      {
+        "en": "The asset manager collaborates closely with Superstate for this innovative project.",
+        "ko": "해당 자산 운용사는 이 혁신적인 프로젝트를 위해 슈퍼스테이트와 긴밀히 협력합니다."
+      },
+      {
+        "en": "Many fintech startups and stablecoin issuers require secure backing assets.",
+        "ko": "많은 핀테크 스타트업과 스테이블코인 발행사들은 안전한 담보 자산을 필요로 합니다."
+      },
+      {
+        "en": "Traditional financial firms want to capture a share of digital dollar reserves.",
+        "ko": "전통 금융 기업들은 디지털 달러 준비금의 시장 점유율을 확보하고자 합니다."
+      },
+      {
+        "en": "Tokenized funds offer faster redemption cycles compared to legacy banking systems.",
+        "ko": "토큰화된 펀드는 기존 은행 시스템에 비해 더 빠른 상환 주기를 제공합니다."
+      },
+      {
+        "en": "On-chain treasury instruments provide transparent yield generation for corporate holders.",
+        "ko": "온체인 국채 상품들은 법인 보유자들에게 투명한 수익률 창출을 제공합니다."
+      },
+      {
+        "en": "Such integration bridges the gap between traditional yields and decentralized finance.",
+        "ko": "이러한 통합은 전통적인 수익률과 탈중앙화 금융 간의 간격을 메워줍니다."
+      }
+    ],
+    "glossary": {
+      "manager": {
+        "meaning": "a person or firm responsible for directing and administering investment portfolios",
+        "pos": "noun"
+      },
+      "blockchain": {
+        "meaning": "a decentralized digital ledger that securely records transactions across computers",
+        "pos": "noun"
+      },
+      "innovative": {
+        "meaning": "featuring new methods, creative ideas, and advanced technological concepts",
+        "pos": "adjective"
+      },
+      "startups": {
+        "meaning": "newly established businesses designed to grow quickly through unique offerings",
+        "pos": "noun"
+      },
+      "backing": {
+        "meaning": "financial support or collateral assets securing the value of a token",
+        "pos": "noun"
+      },
+      "reserves": {
+        "meaning": "supplies of money held in a special account to meet future liabilities",
+        "pos": "noun"
+      },
+      "redemption": {
+        "meaning": "the action of exchanging digital tokens back for underlying fiat money",
+        "pos": "noun"
+      },
+      "legacy": {
+        "meaning": "older traditional technology systems that remain operational within enterprises",
+        "pos": "adjective"
+      },
+      "transparent": {
+        "meaning": "open, clear, and easily verifiable without hidden rules or secretive processes",
+        "pos": "adjective"
+      },
+      "generation": {
+        "meaning": "the act of producing or creating something new like investment yield",
+        "pos": "noun"
+      },
+      "integration": {
+        "meaning": "the combining of different systems so that they work together smoothly",
+        "pos": "noun"
+      },
+      "introduced": {
+        "meaning": "brought a brand new product or concept into active public use",
+        "pos": "verb"
+      },
+      "collaborates": {
+        "meaning": "works jointly with another party on a shared professional project",
+        "pos": "verb"
+      },
+      "require": {
+        "meaning": "need something essential for a specific purpose or operation",
+        "pos": "verb"
+      },
+      "instrument": {
+        "meaning": "a formal legal document defining a monetary right or debt obligation",
+        "pos": "noun"
+      },
+      "holders": {
+        "meaning": "people or entities who legally possess specific financial assets",
+        "pos": "noun"
+      },
+      "decentralized": {
+        "meaning": "controlled by multiple independent nodes rather than a single central authority",
+        "pos": "adjective"
+      },
+      "finance": {
+        "meaning": "the management of large amounts of money, funds, and capital investments",
+        "pos": "noun"
+      },
+      "digital": {
+        "meaning": "stored or transmitted in the form of electronic binary code",
+        "pos": "adjective"
+      },
+      "shares": {
+        "meaning": "equal parts into which the ownership of a company is divided",
+        "pos": "noun"
+      },
+      "yield": {
+        "meaning": "the income return on an investment expressed as a percentage",
+        "pos": "noun"
+      }
+    },
+    "questions": [
+      "Which blockchain is VanEck's new tokenized fund utilizing?",
+      "What does the word 'redemption' mean in a financial fund context?",
+      "How do tokenized money market funds benefit fintech companies and stablecoin issuers?"
+    ],
+    "modelAnswers": [
+      "VanEck's fund issues shares on the Ethereum blockchain via Superstate.",
+      "Redemption refers to the process of exchanging digital shares or tokens back for cash or underlying assets.",
+      "They offer faster settlement cycles, transparent on-chain treasury management, and secure yield generation backed by traditional assets."
+    ]
+  },
+  {
+    "id": "cd-2026-12-23-3",
+    "date": "2026-12-23",
+    "rank": 3,
+    "category": "crypto",
+    "reads": "Crypto #3",
+    "hook": "한국의 빗맥스가 비트코인 랠리에 힘입어 급등한 후, 향후 손실을 막기 위해 보유한 모든 BTC를 USDT로 매각하겠다고 밝혔습니다.",
+    "url": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc",
+    "title": "Korean Firm Bitmax Plans to Liquidate Entire Bitcoin Holdings",
+    "source": "Daybreak Wire (based on CoinDesk)",
+    "passage": "A prominent South Korean company recently experienced a major stock surge. Bitmax previously enjoyed massive gains during the strong crypto buying boom. Corporate leadership now plans to convert all remaining bitcoin holdings into stablecoins. This drastic portfolio shift aims to protect the business from volatility. Management hopes to limit further financial losses amid changing market conditions. The corporate overhaul coincides with a major ownership change agreement. Shareholders reacted positively as the stock price jumped significantly today. Such moves highlight how firms balance crypto exposure with risk management.",
+    "sentences": [
+      {
+        "en": "A prominent South Korean company recently experienced a major stock surge.",
+        "ko": "한 유명 한국 기업이 최근 큰 주가 급등을 경험했습니다."
+      },
+      {
+        "en": "Bitmax previously enjoyed massive gains during the strong crypto buying boom.",
+        "ko": "빗맥스는 이전에 강력한 암호화폐 매수 붐 동안 막대한 이익을 누렸습니다."
+      },
+      {
+        "en": "Corporate leadership now plans to convert all remaining bitcoin holdings into stablecoins.",
+        "ko": "기업 경영진은 이제 남은 모든 비트코인 보유 자산을 스테이블코인으로 전환할 계획입니다."
+      },
+      {
+        "en": "This drastic portfolio shift aims to protect the business from volatility.",
+        "ko": "이번 급진적인 포트폴리오 전환은 기업을 변동성으로부터 보호하는 것을 목표로 합니다."
+      },
+      {
+        "en": "Management hopes to limit further financial losses amid changing market conditions.",
+        "ko": "경영진은 변화하는 시장 상황 속에서 추가적인 재정적 손실을 제한하고자 합니다."
+      },
+      {
+        "en": "The corporate overhaul coincides with a major ownership change agreement.",
+        "ko": "이번 기업 개편은 주요 지배구조 변경 합의와 맞물려 있습니다."
+      },
+      {
+        "en": "Shareholders reacted positively as the stock price jumped significantly today.",
+        "ko": "주가 오늘 크게 급등하면서 주주들은 긍정적으로 반응했습니다."
+      },
+      {
+        "en": "Such moves highlight how firms balance crypto exposure with risk management.",
+        "ko": "이러한 움직임은 기업들이 암호화폐 익스포저와 리스크 관리를 어떻게 조화시키는지 보여줍니다."
+      }
+    ],
+    "glossary": {
+      "experienced": {
+        "meaning": "lived through or underwent a specific event or emotional condition",
+        "pos": "verb"
+      },
+      "surge": {
+        "meaning": "a sudden and great increase in price, value, or activity levels",
+        "pos": "noun"
+      },
+      "previously": {
+        "meaning": "at a time before the present or prior to the current moment",
+        "pos": "adverb"
+      },
+      "gains": {
+        "meaning": "profits or increases in financial wealth achieved through investments",
+        "pos": "noun"
+      },
+      "leadership": {
+        "meaning": "the executive officers who guide and direct an organization's strategy",
+        "pos": "noun"
+      },
+      "convert": {
+        "meaning": "to change something from one form or currency into another",
+        "pos": "verb"
+      },
+      "holdings": {
+        "meaning": "financial assets, stocks, or cryptocurrencies currently owned by an entity",
+        "pos": "noun"
+      },
+      "drastic": {
+        "meaning": "extreme, severe, and having a sudden impact on existing operations",
+        "pos": "adjective"
+      },
+      "portfolio": {
+        "meaning": "a collection of investments and financial holdings owned by a company",
+        "pos": "noun"
+      },
+      "volatility": {
+        "meaning": "frequent and unpredictable price changes in financial markets over time",
+        "pos": "noun"
+      },
+      "management": {
+        "meaning": "the control and administration of business operations or corporate risks",
+        "pos": "noun"
+      },
+      "overhaul": {
+        "meaning": "a thorough restructuring and reorganization of an enterprise or system",
+        "pos": "noun"
+      },
+      "coincides": {
+        "meaning": "happens at the exact same time as another event or agreement",
+        "pos": "verb"
+      },
+      "ownership": {
+        "meaning": "the legal right of possession over corporate shares or assets",
+        "pos": "noun"
+      },
+      "reacted": {
+        "meaning": "responded emotionally or behaviorally to a specific stimulus or news",
+        "pos": "verb"
+      },
+      "significantly": {
+        "meaning": "in a sufficiently great or important way as to be noticeable",
+        "pos": "adverb"
+      },
+      "highlight": {
+        "meaning": "to draw special attention to an important fact or tendency",
+        "pos": "verb"
+      },
+      "balance": {
+        "meaning": "to keep different elements in a stable and proper proportion",
+        "pos": "verb"
+      },
+      "firm": {
+        "meaning": "a business organization or commercial company providing professional services",
+        "pos": "noun"
+      },
+      "stock": {
+        "meaning": "the capital raised by a company through the issue of shares",
+        "pos": "noun"
+      },
+      "prices": {
+        "meaning": "the amounts of money expected or given in payment for goods",
+        "pos": "noun"
+      }
+    },
+    "questions": [
+      "What currency does Bitmax plan to convert its entire bitcoin holding into?",
+      "What does the word 'volatility' mean in the context of cryptocurrency markets?",
+      "Why might a public company decide to liquidate its volatile crypto assets during a restructure?"
+    ],
+    "modelAnswers": [
+      "Bitmax plans to convert its entire bitcoin holding into USDT.",
+      "Volatility refers to the tendency of asset prices to fluctuate rapidly and unpredictably over short periods of time.",
+      "A company might liquidate volatile assets to protect its balance sheet from sudden market downturns and provide stability during corporate ownership changes."
+    ]
+  },
+  {
+    "id": "ec-2026-12-23-1",
+    "date": "2026-12-23",
+    "rank": 4,
+    "category": "economy",
+    "reads": "Economy #1",
+    "hook": "중국의 채권 금리 하락과 일본식 장기 침체 우려를 분석하여 거시경제 트렌드를 파악할 수 있는 유익한 기사입니다.",
+    "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+    "title": "China Bond Yields Hint at Stagnation Risks",
+    "source": "Daybreak Wire (based on business news)",
+    "passage": "Chinese government bonds are experiencing record low yields due to weak domestic demand. Households prefer saving money instead of spending it on goods and services. Businesses remain extremely reluctant to borrow capital for new expansion projects. Investors are channeling excess liquidity directly into safe government debt instruments. This trend strongly reminds financial analysts of Japan's prolonged economic stagnation era. Deflationary pressures could severely undermine the broader growth momentum across the nation. Policymakers face difficult challenges to restore consumer confidence and business activity. Global markets watch these developments closely to gauge future industrial demand shifts. Without aggressive fiscal stimulus, recovery might take much longer than anticipated.",
+    "sentences": [
+      {
+        "en": "Chinese government bonds are experiencing record low yields due to weak domestic demand.",
+        "ko": "중국 국채는 취약한 내수 수요로 인해 역대 최저 금리를 기록하고 있습니다."
+      },
+      {
+        "en": "Households prefer saving money instead of spending it on goods and services.",
+        "ko": "가계는 상품과 서비스에 소비하는 것보다 저축하는 것을 선호합니다."
+      },
+      {
+        "en": "Businesses remain extremely reluctant to borrow capital for new expansion projects.",
+        "ko": "기업들은 새로운 확장 프로젝트를 위한 자금 차입을 극도로 꺼리고 있습니다."
+      },
+      {
+        "en": "Investors are channeling excess liquidity directly into safe government debt instruments.",
+        "ko": "투자자들은 과잉 유동성을 안전한 국채 상품으로 직접 유입시키고 있습니다."
+      },
+      {
+        "en": "This trend strongly reminds financial analysts of Japan's prolonged economic stagnation era.",
+        "ko": "이러한 추세는 금융 분석가들에게 일본의 장기 경제 침체기를 강력하게 연상시킵니다."
+      },
+      {
+        "en": "Deflationary pressures could severely undermine the broader growth momentum across the nation.",
+        "ko": "디플레이션 압력은 국가 전반의 광범위한 성장 모멘텀을 심각하게 훼손할 수 있습니다."
+      },
+      {
+        "en": "Policymakers face difficult challenges to restore consumer confidence and business activity.",
+        "ko": "정책 입안자들은 소비자 신뢰와 기업 활동을 회복하기 위한 어려운 과제에 직면해 있습니다."
+      },
+      {
+        "en": "Global markets watch these developments closely to gauge future industrial demand shifts.",
+        "ko": "글로벌 시장은 향후 산업 수요 변화를 가늠하기 위해 이러한 동향을 면밀히 주시하고 있습니다."
+      },
+      {
+        "en": "Without aggressive fiscal stimulus, recovery might take much longer than anticipated.",
+        "ko": "공격적인 재정 부양책이 없다면 회복은 예상보다 훨씬 오래 걸릴 수 있습니다."
+      }
+    ],
+    "glossary": {
+      "yields": {
+        "meaning": "financial returns generated by an investment expressed as a percentage over time",
+        "pos": "noun"
+      },
+      "stagnation": {
+        "meaning": "a prolonged period of little or no growth in a country's economic activity",
+        "pos": "noun"
+      },
+      "households": {
+        "meaning": "all the people who live together in a single domestic housing unit",
+        "pos": "noun"
+      },
+      "reluctant": {
+        "meaning": "unwilling and hesitant to take a particular action or make a choice",
+        "pos": "adjective"
+      },
+      "channeling": {
+        "meaning": "Guiding money or resources along a specific pathway toward a designated destination.",
+        "pos": "verb"
+      },
+      "liquidity": {
+        "meaning": "The ease with which financial assets and cash can be converted into actual money.",
+        "pos": "noun"
+      },
+      "prolonged": {
+        "meaning": "continuing for a long time or longer than usual without stopping",
+        "pos": "adjective"
+      },
+      "deflationary": {
+        "meaning": "causing a general decline in prices and reduction of business activity",
+        "pos": "adjective"
+      },
+      "undermine": {
+        "meaning": "to gradually weaken the strength or effectiveness of something important",
+        "pos": "verb"
+      },
+      "momentum": {
+        "meaning": "the driving force or strength that keeps an ongoing process moving forward",
+        "pos": "noun"
+      },
+      "policymakers": {
+        "meaning": "government officials responsible for making new laws and economic strategies",
+        "pos": "noun"
+      },
+      "anticipate": {
+        "meaning": "to expect or predict something will happen before it actually occurs",
+        "pos": "verb"
+      },
+      "excess": {
+        "meaning": "an amount that is more than necessary or standard for a situation",
+        "pos": "noun"
+      },
+      "borrow": {
+        "meaning": "to take and use money from a lender with an agreement to repay",
+        "pos": "verb"
+      },
+      "investors": {
+        "meaning": "individuals or entities putting capital into financial assets to gain profit",
+        "pos": "noun"
+      },
+      "instruments": {
+        "meaning": "formal legal and financial documents representing a monetary asset or debt",
+        "pos": "noun"
+      },
+      "analysts": {
+        "meaning": "experts who examine financial data to provide professional market insights",
+        "pos": "noun"
+      },
+      "pressures": {
+        "meaning": "continuous forces that produce strain or influence on a system",
+        "pos": "noun"
+      },
+      "broader": {
+        "meaning": "including a wider range of elements or covering a larger overall scope",
+        "pos": "adjective"
+      },
+      "stimulus": {
+        "meaning": "an action or policy designed to encourage economic activity and growth",
+        "pos": "noun"
+      }
+    },
+    "questions": [
+      "What specific factor is causing Chinese bond yields to drop to record lows?",
+      "Explain how the text describes the behavior of households and businesses in China regarding capital.",
+      "In your view, what monetary or fiscal measures should Beijing adopt to prevent a Japan-style stagnation?"
+    ],
+    "modelAnswers": [
+      "Chinese bond yields are dropping to record lows because weak domestic demand has left households saving rather than spending, while businesses refuse to borrow.",
+      "The text notes that households prefer saving money rather than purchasing goods, and corporate entities remain extremely reluctant to borrow capital for expansion.",
+      "Beijing should implement aggressive fiscal stimulus packages aimed directly at boosting consumer purchasing power and encouraging corporate investment."
+    ]
+  },
+  {
+    "id": "ec-2026-12-23-2",
+    "date": "2026-12-23",
+    "rank": 5,
+    "category": "economy",
+    "reads": "Economy #2",
+    "hook": "영국의 11월 재정 차입 규모가 예상보다 양호했던 배경과 거시 경제적 의미를 배울 수 있는 실속 있는 기사입니다.",
+    "url": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
+    "title": "UK Borrowing Beats Forecasts on Debt Rates",
+    "source": "Daybreak Wire (based on business news)",
+    "passage": "The United Kingdom government borrowed less money than expected during November. Official figures reported a monthly deficit figure of approximately eight billion pounds. City economists had previously predicted a much higher borrowing total for the month. Global interest rates dropped significantly, easing the burden on state finances. Lower debt payments covering student loan schemes also helped reduce overall outlays. At the same time, recent economic growth metrics were revised slightly downward. Treasury officials monitor these fiscal updates carefully to plan future national budgets. Market participants remain watchful regarding inflation trends and upcoming central bank policies.",
+    "sentences": [
+      {
+        "en": "The United Kingdom government borrowed less money than expected during November.",
+        "ko": "영국 정부는 11월 동안 예상보다 적은 돈을 차입했습니다."
+      },
+      {
+        "en": "Official figures reported a monthly deficit figure of approximately eight billion pounds.",
+        "ko": "공식 수치는 약 80억 파운드의 월간 재정 적자 규모를 보고했습니다."
+      },
+      {
+        "en": "City economists had previously predicted a much higher borrowing total for the month.",
+        "ko": "도시의 경제학자들은 이전에 그달의 훨씬 더 높은 차입 총액을 예측했었습니다."
+      },
+      {
+        "en": "Global interest rates dropped significantly, easing the burden on state finances.",
+        "ko": "글로벌 금리가 크게 하락하여 국가 재정에 가해진 부담을 완화했습니다."
+      },
+      {
+        "en": "Lower debt payments covering student loan schemes also helped reduce overall outlays.",
+        "ko": "학자금 대출 제도를 다루는 부채 상환금 감소도 전체 지출을 줄이는 데 도움이 되었습니다."
+      },
+      {
+        "en": "At the same time, recent economic growth metrics were revised slightly downward.",
+        "ko": "동시에 최근 경제 성장 지표는 소폭 하향 조정되었습니다."
+      },
+      {
+        "en": "Treasury officials monitor these fiscal updates carefully to plan future national budgets.",
+        "ko": "재무부 관료들은 향후 국가 예산을 계획하기 위해 이러한 재정 업데이트를 주의 깊게 모니터링합니다."
+      },
+      {
+        "en": "Market participants remain watchful regarding inflation trends and upcoming central bank policies.",
+        "ko": "시장 참여자들은 인플레이션 동향과 다가오는 중앙은행 정책에 대해 계속 경계하고 있습니다."
+      }
+    ],
+    "glossary": {
+      "borrowed": {
+        "meaning": "secured funds from external lenders with a legal obligation to return them",
+        "pos": "verb"
+      },
+      "deficit": {
+        "meaning": "the amount by which government spending exceeds total revenue collected",
+        "pos": "noun"
+      },
+      "economists": {
+        "meaning": "professionals who study production and distribution of wealth and resources",
+        "pos": "noun"
+      },
+      "predicted": {
+        "meaning": "estimated that a specific event or outcome would happen in the future",
+        "pos": "verb"
+      },
+      "significantly": {
+        "meaning": "in a way that is sufficiently great or important to be worthy of attention",
+        "pos": "adverb"
+      },
+      "easing": {
+        "meaning": "making a painful or burdensome condition less severe or intense",
+        "pos": "verb"
+      },
+      "finances": {
+        "meaning": "the monetary resources and management affairs of a government or organization",
+        "pos": "noun"
+      },
+      "schemes": {
+        "meaning": "large scale systematic plans or arrangements put in place by authorities",
+        "pos": "noun"
+      },
+      "outlays": {
+        "meaning": "amounts of money spent on various operational needs or public projects",
+        "pos": "noun"
+      },
+      "metrics": {
+        "meaning": "standards of measurement used to track and assess performance or trends",
+        "pos": "noun"
+      },
+      "revised": {
+        "meaning": "changed or altered after reexamination of data or previous estimates",
+        "pos": "adjective"
+      },
+      "downward": {
+        "meaning": "moving or pointing toward a lower position, level, or numerical value",
+        "pos": "adjective"
+      },
+      "officials": {
+        "meaning": "persons holding public office or performing authorized administrative duties",
+        "pos": "noun"
+      },
+      "monitor": {
+        "meaning": "to watch and check the progress or quality of something over time",
+        "pos": "verb"
+      },
+      "fiscal": {
+        "meaning": "relating to government revenue, public taxation, and national spending",
+        "pos": "adjective"
+      },
+      "participants": {
+        "meaning": "individuals or institutions taking part in a specific market or activity",
+        "pos": "noun"
+      },
+      "watchful": {
+        "meaning": "alertly observant and paying close attention to potential risks or changes",
+        "pos": "adjective"
+      },
+      "upcoming": {
+        "meaning": "happening or appearing soon in the near future timeline",
+        "pos": "adjective"
+      },
+      "burden": {
+        "meaning": "a heavy load or source of distress weighing down a person or system",
+        "pos": "noun"
+      },
+      "total": {
+        "meaning": "the complete amount resulting from the addition of several distinct figures",
+        "pos": "noun"
+      }
+    },
+    "questions": [
+      "How much did the UK government borrow in November, and how did it compare to forecasts?",
+      "What two primary factors contributed to the lower-than-expected borrowing figure?",
+      "Why might a lower borrowing figure coexist with a downward revision in economic growth?"
+    ],
+    "modelAnswers": [
+      "The UK government borrowed 8.7 billion pounds in November, which was much lower than the 10.2 billion pounds forecast by city economists.",
+      "The lower figure resulted from a fall in global interest rates and reduced debt payments linked to state-backed student loan schemes.",
+      "Lower borrowing might reflect strict public spending controls or lower debt servicing costs, even while broad commercial activity slows down."
+    ]
+  },
+  {
+    "id": "ec-2026-12-23-3",
+    "date": "2026-12-23",
+    "rank": 6,
+    "category": "economy",
+    "reads": "Economy #3",
+    "hook": "글로벌 사모펀드의 대형 인수 시도와 엔터테인먼트 시장의 투자 동향을 다루어 비즈니스 인사이트를 넓혀주는 기사입니다.",
+    "url": "https://www.theguardian.com/business/2026/dec/22/elliott-advisors-hedge-fund-investment-vue-cinema",
+    "title": "Private Equity Weighs Mega Bid for Cinema Chain",
+    "source": "Daybreak Wire (based on business news)",
+    "passage": "A major US hedge fund is reportedly considering a massive acquisition proposal. The target of this potential buyout is a well-known international cinema chain. Elliott Advisors previously invested successfully in prominent retail bookstore brands. Financial advisers have been approached to explore a stock market flotation option. Activist investors aggressively target distressed assets to unlock hidden shareholder value. Entertainment businesses face shifting consumer habits in the post-pandemic digital era. Multiplex operators continue seeking new revenue streams to stabilize operational income. Private equity firms hold substantial dry powder ready for opportunistic large transactions.",
+    "sentences": [
+      {
+        "en": "A major US hedge fund is reportedly considering a massive acquisition proposal.",
+        "ko": "한 대형 미국 헤지펀드가 거대한 인수 제안을 검토하고 있는 것으로 전해졌습니다."
+      },
+      {
+        "en": "The target of this potential buyout is a well-known international cinema chain.",
+        "ko": "이번 잠재적 인수 대상은 잘 알려진 국제 영화관 체인입니다."
+      },
+      {
+        "en": "Elliott Advisors previously invested successfully in prominent retail bookstore brands.",
+        "ko": "엘리엇 어드바이저스는 이전에 저명한 소매 서점 브랜드에 성공적으로 투자했습니다."
+      },
+      {
+        "en": "Financial advisers have been approached to explore a stock market flotation option.",
+        "ko": "주식 시장 상장 옵션을 탐색하기 위해 금융 자문사들에 접촉이 이루어졌습니다."
+      },
+      {
+        "en": "Activist investors aggressively target distressed assets to unlock hidden shareholder value.",
+        "ko": "행동주의 투자자들은 숨겨진 주주 가치를 창출하기 위해 부실 자산을 공격적으로 타겟팅합니다."
+      },
+      {
+        "en": "Entertainment businesses face shifting consumer habits in the post-pandemic digital era.",
+        "ko": "엔터테인먼트 기업들은 팬데믹 이후 디지털 시대에 변화하는 소비자 습관에 직면해 있습니다."
+      },
+      {
+        "en": "Multiplex operators continue seeking new revenue streams to stabilize operational income.",
+        "ko": "멀티플렉스 운영사들은 영업 이익을 안정시키기 위해 새로운 수익원을 계속 모색하고 있습니다."
+      },
+      {
+        "en": "Private equity firms hold substantial dry powder ready for opportunistic large transactions.",
+        "ko": "사모펀드들은 기회주의적인 대규모 거래를 위해 상당한 유동 자금을 보유하고 있습니다."
+      }
+    ],
+    "glossary": {
+      "acquisition": {
+        "meaning": "the corporate action of one company purchasing most or all of another",
+        "pos": "noun"
+      },
+      "proposal": {
+        "meaning": "a formal plan or suggestion put forward for consideration by decision makers",
+        "pos": "noun"
+      },
+      "prominent": {
+        "meaning": "important, famous, and standing out clearly within a specific industry",
+        "pos": "adjective"
+      },
+      "advisers": {
+        "meaning": "consultants providing professional expert guidance on complex business strategies",
+        "pos": "noun"
+      },
+      "flotation": {
+        "meaning": "the process of offering a company shares to the public on an exchange",
+        "pos": "noun"
+      },
+      "distressed": {
+        "meaning": "experiencing severe financial trouble and facing operational vulnerability",
+        "pos": "adjective"
+      },
+      "shareholder": {
+        "meaning": "an owner of shares in a corporate business enterprise or firm",
+        "pos": "noun"
+      },
+      "multiplex": {
+        "meaning": "A large modern building containing many separate auditoriums for showing films.",
+        "pos": "noun"
+      },
+      "streams": {
+        "meaning": "continuous flows of revenue or income generated through various channels",
+        "pos": "noun"
+      },
+      "substantial": {
+        "meaning": "of considerable importance, size, or worth in financial contexts",
+        "pos": "adjective"
+      },
+      "opportunistic": {
+        "meaning": "exploiting immediate circumstances for gain without strict adherence to plans",
+        "pos": "adjective"
+      },
+      "transactions": {
+        "meaning": "business exchanges in which goods, services, or money are transferred",
+        "pos": "noun"
+      },
+      "fund": {
+        "meaning": "an organized pool of capital gathered for investing purposes",
+        "pos": "noun"
+      },
+      "retail": {
+        "meaning": "the selling of goods directly to consumers through shops and stores",
+        "pos": "noun"
+      },
+      "explore": {
+        "meaning": "to investigate thoroughly in order to discover new possibilities",
+        "pos": "verb"
+      },
+      "target": {
+        "meaning": "a specific objective or entity selected for an intentional action",
+        "pos": "noun"
+      },
+      "operators": {
+        "meaning": "companies or individuals managing the day-to-day functions of a facility",
+        "pos": "noun"
+      },
+      "income": {
+        "meaning": "money received on a regular basis from work or investments",
+        "pos": "noun"
+      },
+      "ready": {
+        "meaning": "fully prepared and equipped to take immediate action when needed",
+        "pos": "adjective"
+      },
+      "assets": {
+        "meaning": "valuable economic resources owned by an individual or corporate entity",
+        "pos": "noun"
+      }
+    },
+    "questions": [
+      "Which investment firm is reportedly considering a 1.5 billion pound bid for the Vue cinema chain?",
+      "What alternative corporate action are financial advisers exploring alongside a direct sale?",
+      "How do activist investors like Elliott Advisors typically seek to create value in the companies they target?"
+    ],
+    "modelAnswers": [
+      "Elliott Advisors, the US hedge fund behind Waterstones, is reportedly weighing a 1.5 billion pound bid for Vue.",
+      "Financial advisers are exploring either a direct trade sale or a stock market flotation for the cinema chain.",
+      "Activist investors typically apply aggressive pressure and strategic restructuring to unlock hidden asset value and improve returns."
+    ]
+  },
+  {
+    "id": "kr-2026-12-23-1",
+    "date": "2026-12-23",
+    "rank": 7,
+    "category": "korea",
+    "reads": "Korea #1",
+    "hook": "한국은행의 서울 잔류를 둘러싼 갈등과 중앙은행 독립성 문제를 다룬 핵심 금융 뉴스를 확인해보세요.",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GNDNIbEJJTGQ1UUo3ZDAwOGNIVkpIUHAzVVdFcVB6bW84MXlfc1hPcDZKU2ZoMjdVT2FKWlNOVzlfTnVlbmtXcHFyZ3JyQmdXeDFuQ2VBWGRrSV9sQldJWFpBQUtSdUYwQ0NoaUx3U2o",
+    "title": "Central Bank Fights Relocation Plan",
+    "source": "Daybreak Wire (based on Korean business press)",
+    "passage": "South Korea's central bank is currently locked in a fierce institutional struggle. The government proposed moving the monetary authority out of the capital city. Bank officials strongly argue that this move threatens their vital operational independence. Critics worry that political interference could eventually compromise monetary policy decisions. Financial experts point out that proximity to markets is crucial for daily operations. Lawmakers claim the relocation aims to foster balanced regional development across the country. However, union members view the administrative order as a disguised political pressure tactic. Maintaining credibility in global financial markets remains a top priority for leadership. Any perceived loss of autonomy might trigger negative reactions from foreign investors. The ongoing dispute highlights the delicate balance between state power and fiscal guardianship.",
+    "sentences": [
+      {
+        "en": "South Korea's central bank is currently locked in a fierce institutional struggle.",
+        "ko": "한국은행은 현재 치열한 제도적 갈등에 휩싸여 있다."
+      },
+      {
+        "en": "The government proposed moving the monetary authority out of the capital city.",
+        "ko": "정부는 통화당국을 수도 밖으로 이전하는 안을 제안했다."
+      },
+      {
+        "en": "Bank officials strongly argue that this move threatens their vital operational independence.",
+        "ko": "한국은행 관계자들은 이 조치가 그들의 중요한 운영상 독립성을 위협한다고 강력히 주장한다."
+      },
+      {
+        "en": "Critics worry that political interference could eventually compromise monetary policy decisions.",
+        "ko": "비평가들은 정치적 간섭이 결국 통화정책 결정을 훼손할 수 있다고 우려한다."
+      },
+      {
+        "en": "Financial experts point out that proximity to markets is crucial for daily operations.",
+        "ko": "금융 전문가들은 시장과의 인접성이 일상적인 업무에 매우 중요하다고 지적한다."
+      },
+      {
+        "en": "Lawmakers claim the relocation aims to foster balanced regional development across the country.",
+        "ko": "입법부 의원들은 이번 이전이 전국적인 균형 지역 발전을 촉진하기 위한 것이라고 주장한다."
+      },
+      {
+        "en": "However, union members view the administrative order as a disguised political pressure tactic.",
+        "ko": "그러나 노조원들은 이 행정 명령을 위장된 정치적 압박 전술로 보고 있다."
+      },
+      {
+        "en": "Maintaining credibility in global financial markets remains a top priority for leadership.",
+        "ko": "글로벌 금융 시장에서 신뢰성을 유지하는 것은 경영진에게 최우선 과제로 남아 있다."
+      },
+      {
+        "en": "Any perceived loss of autonomy might trigger negative reactions from foreign investors.",
+        "ko": "자율성의 상실로 인식되는 것은 외국 투자자들로부터 부정적인 반응을 촉발할 수 있다."
+      },
+      {
+        "en": "The ongoing dispute highlights the delicate balance between state power and fiscal guardianship.",
+        "ko": "진행 중인 이 분쟁은 국가 권력과 재정 수호 사이의 미묘한 균형을 강조한다."
+      }
+    ],
+    "glossary": {
+      "institutional": {
+        "meaning": "relating to a large established organization or system that runs public or commercial services",
+        "pos": "adjective"
+      },
+      "authority": {
+        "meaning": "the power or right to give orders and make important decisions for a group",
+        "pos": "noun"
+      },
+      "vital": {
+        "meaning": "absolutely necessary or extremely important for the success of a specific activity",
+        "pos": "adjective"
+      },
+      "interference": {
+        "meaning": "the action of getting involved in a situation where you are not wanted or needed",
+        "pos": "noun"
+      },
+      "compromise": {
+        "meaning": "to accept standards that are lower than is desirable or to damage something valuable",
+        "pos": "verb"
+      },
+      "proximity": {
+        "meaning": "nearness in space or time between two different physical objects or events",
+        "pos": "noun"
+      },
+      "relocation": {
+        "meaning": "the action of moving a business or an organization to a new physical place",
+        "pos": "noun"
+      },
+      "foster": {
+        "meaning": "to encourage the development or growth of ideas, feelings, or economic plans",
+        "pos": "verb"
+      },
+      "administrative": {
+        "meaning": "relating to the management of public affairs or routine business operations",
+        "pos": "adjective"
+      },
+      "disguised": {
+        "meaning": "having a false appearance in order to conceal the true nature of something",
+        "pos": "adjective"
+      },
+      "tactic": {
+        "meaning": "a carefully planned strategy or action designed to achieve a specific objective",
+        "pos": "noun"
+      },
+      "credibility": {
+        "meaning": "the quality of being trusted and believed in by other people or markets",
+        "pos": "noun"
+      },
+      "priority": {
+        "meaning": "the fact or condition of being regarded or treated as more important than others",
+        "pos": "noun"
+      },
+      "perceived": {
+        "meaning": "interpreted or regarded in a specific way by observers or the general public",
+        "pos": "adjective"
+      },
+      "autonomy": {
+        "meaning": "the right or condition of self-government and freedom from external control",
+        "pos": "noun"
+      },
+      "trigger": {
+        "meaning": "to cause a sudden reaction or event to happen very quickly",
+        "pos": "verb"
+      },
+      "dispute": {
+        "meaning": "a serious disagreement or argument between two opposing groups or factions",
+        "pos": "noun"
+      },
+      "delicate": {
+        "meaning": "requiring great attention, careful handling, or tact to avoid causing problems",
+        "pos": "adjective"
+      },
+      "fiscal": {
+        "meaning": "relating to government revenue, taxes, public money, and financial management",
+        "pos": "adjective"
+      },
+      "guardianship": {
+        "meaning": "the position of protecting or carefully managing something valuable on behalf of others",
+        "pos": "noun"
+      }
+    },
+    "questions": [
+      "What specific institutional conflict is currently involving South Korea's central bank?",
+      "How does the word autonomy relate to the central bank's operational concerns according to the passage?",
+      "Do you think moving major financial institutions out of Seoul helps regional development? Why or why not?"
+    ],
+    "modelAnswers": [
+      "South Korea's central bank is currently fighting against a government proposal to move the monetary authority out of the capital city, which staff fear will compromise its independence.",
+      "Autonomy represents the freedom from external political control, which bank officials argue is vital for maintaining credibility and making unbiased monetary policy decisions without interference.",
+      "I believe that forced relocation often disrupts market proximity and damages operational efficiency, suggesting that balanced growth should instead be driven by local tax incentives rather than moving institutions."
+    ]
+  },
+  {
+    "id": "kr-2026-12-23-2",
+    "date": "2026-12-23",
+    "rank": 8,
+    "category": "korea",
+    "reads": "Korea #2",
+    "hook": "내년 한국 경제의 성장 전망과 소득 불평등 해소 목표를 다린 최신 경제 전망 기사입니다.",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOGh3RTh1M3A4UjJNc1ZWS1M5b3U5eWhEWXVCMHk1T090ckhvZDhVa1pxbHozMTVoX1Jid2hfWkhONU9sbDNOdXh5NWtnZk5QbmRKMnBROEk4Y3Bob25JYjhITkRaNnp6V0V2Y2J6Y3RSNEdhbkY0dzZFWjRRRWotbkRNRS1URW12UkVId2tjNkQza3hCNTBCcU5RbmdQWXluWk8wSDl4b1B2SE4yWDRhZFpNTU9hUEtOM1luYkUyT1ptbEYtMm1yUA",
+    "title": "Stronger Growth and Inequality Targets",
+    "source": "Daybreak Wire (based on Korean business press)",
+    "passage": "South Korean macroeconomic indicators point toward healthier growth trajectories next year. Policymakers anticipate an acceleration in domestic commerce and industrial output. However, robust aggregate expansion alone cannot solve persistent social divides. Therefore, the administration intends to focus heavily on reducing wealth gaps. Targeted welfare programs will aim to protect vulnerable low-income households. Labor market reforms are necessary to address structural employment challenges. Economists suggest that sustainable prosperity requires both high productivity and fair distribution. Global trade headwinds might still create unexpected turbulence for export manufacturers. Fiscal buffers will provide necessary protection against unforeseen external shocks. Strategic investments in green technology will secure future competitive advantages.",
+    "sentences": [
+      {
+        "en": "South Korean macroeconomic indicators point toward healthier growth trajectories next year.",
+        "ko": "한국의 거시경제 지표들은 내년에 더 건강한 성장 궤도를 가리키고 있다."
+      },
+      {
+        "en": "Policymakers anticipate an acceleration in domestic commerce and industrial output.",
+        "ko": "정책 입안자들은 국내 상업과 산업 생산의 가속화를 예상하고 있다."
+      },
+      {
+        "en": "However, robust aggregate expansion alone cannot solve persistent social divides.",
+        "ko": "그러나 강력한 총체적 확산만으로는 지속되는 사회적 격차를 해결할 수 없다."
+      },
+      {
+        "en": "Therefore, the administration intends to focus heavily on reducing wealth gaps.",
+        "ko": "따라서 행정부는 부의 격차를 줄이는 데 크게 집중할 의도이다."
+      },
+      {
+        "en": "Targeted welfare programs will aim to protect vulnerable low-income households.",
+        "ko": "맞춤형 복지 프로그램은 취약한 저소득 가구를 보호하는 것을 목표로 할 것이다."
+      },
+      {
+        "en": "Labor market reforms are necessary to address structural employment challenges.",
+        "ko": "노동시장 개혁은 구조적 고용 과제를 해결하는 데 필수적이다."
+      },
+      {
+        "en": "Economists suggest that sustainable prosperity requires both high productivity and fair distribution.",
+        "ko": "경제학자들은 지속 가능한 번영이 높은 생산성과 공정한 분배를 모두 요구한다고 시사한다."
+      },
+      {
+        "en": "Global trade headwinds might still create unexpected turbulence for export manufacturers.",
+        "ko": "글로벌 교역 역풍은 수출 제조업체들에게 여전히 예상치 못한 혼란을 야기할 수 있다."
+      },
+      {
+        "en": "Fiscal buffers will provide necessary protection against unforeseen external shocks.",
+        "ko": "재정 완충 장치는 예기치 않은 외부 충격에 대비한 필요한 보호를 제공할 것이다."
+      },
+      {
+        "en": "Strategic investments in green technology will secure future competitive advantages.",
+        "ko": "녹색 기술에 대한 전략적 투자는 미래의 경쟁 우위를 확보할 것이다."
+      }
+    ],
+    "glossary": {
+      "macroeconomic": {
+        "meaning": "relating to the branch of economics concerned with large-scale or general economic factors",
+        "pos": "adjective"
+      },
+      "indicators": {
+        "meaning": "statistical values that show the current state or trend of a financial system",
+        "pos": "noun"
+      },
+      "trajectories": {
+        "meaning": "the paths or directions along which something develops over a period of time",
+        "pos": "noun"
+      },
+      "anticipate": {
+        "meaning": "to regard as probable or to expect something to happen in the future",
+        "pos": "verb"
+      },
+      "acceleration": {
+        "meaning": "a process where something happens or develops at a much faster rate",
+        "pos": "noun"
+      },
+      "robust": {
+        "meaning": "strong, healthy, and capable of performing well under difficult or demanding conditions",
+        "pos": "adjective"
+      },
+      "aggregate": {
+        "meaning": "formed by combining several separate elements into a single total sum",
+        "pos": "adjective"
+      },
+      "persistent": {
+        "meaning": "continuing to exist or occur over a long period without stopping",
+        "pos": "adjective"
+      },
+      "vulnerable": {
+        "meaning": "exposed to the possibility of being harmed or suffering from financial hardship",
+        "pos": "adjective"
+      },
+      "structural": {
+        "meaning": "relating to the basic way that an organization, industry, or society is built",
+        "pos": "adjective"
+      },
+      "sustainable": {
+        "meaning": "able to be maintained at a certain rate or level without exhausting natural resources",
+        "pos": "adjective"
+      },
+      "prosperity": {
+        "meaning": "the state of being successful and flourishing, especially in financial terms",
+        "pos": "noun"
+      },
+      "productivity": {
+        "meaning": "The overall efficiency of effort measured by comparing output volume against input resources.",
+        "pos": "noun"
+      },
+      "distribution": {
+        "meaning": "the way in which wealth, possessions, or resources are shared among people",
+        "pos": "noun"
+      },
+      "headwinds": {
+        "meaning": "forces that make progress or upward movement significantly harder to achieve",
+        "pos": "noun"
+      },
+      "turbulence": {
+        "meaning": "violent or unsteady movement and disruption in market conditions or prices",
+        "pos": "noun"
+      },
+      "buffers": {
+        "meaning": "protective measures or financial reserves used to cushion against sudden shocks",
+        "pos": "noun"
+      },
+      "unforeseen": {
+        "meaning": "not anticipated or predicted beforehand by analysts or corporate planners",
+        "pos": "adjective"
+      },
+      "strategic": {
+        "meaning": "carefully designed to serve a particular purpose or gain a long-term advantage",
+        "pos": "adjective"
+      },
+      "advantages": {
+        "meaning": "conditions or circumstances that put one in a favorable or superior position",
+        "pos": "noun"
+      }
+    },
+    "questions": [
+      "What are the main economic goals for South Korea next year besides stronger growth?",
+      "What does the passage say about the relationship between aggregate expansion and social divides?",
+      "How should policymakers balance export-driven growth with reducing wealth inequality in your view?"
+    ],
+    "modelAnswers": [
+      "Besides aiming for stronger economic growth, South Korea intends to target inequality by reducing wealth gaps and protecting vulnerable low-income households.",
+      "The passage states that robust aggregate expansion alone cannot solve persistent social divides, meaning fair distribution and targeted welfare are also necessary.",
+      "Governments should channel export revenues into targeted social safety nets and educational investments, ensuring that technological and industrial gains benefit all segments of the workforce equally."
+    ]
+  },
+  {
+    "id": "kr-2026-12-23-3",
+    "date": "2026-12-23",
+    "rank": 9,
+    "category": "korea",
+    "reads": "Korea #3",
+    "hook": "한미 정상회담에서 다뤄진 무역 적자 및 방위비 분담 이슈를 분석한 외신 보도를 살펴보세요.",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJ2V1Nsel9BWjA2cVo5VmliaXVQcHltejFsUFpNVWtrRndsY1BFcWJlOGsxUnJ2VWZmSjR5RUVzakhVanhGR19tU2RQLXU3a3dxZnlFRGRmZFFDcmlPUW52UmxZYkhRNXQ2c0tVWTc5UWp0OE04Ukhtaml3a21RZU11Z2FGU1JxU3JwYi1mMTlXZ1J1UXNtMVB1RmRtTUhtR3RyWm9Bb3I1U3F5cmpGVDRPb3dqWV9s",
+    "title": "Trump Presses Seoul on Trade Gap",
+    "source": "Daybreak Wire (based on Korean business press)",
+    "passage": "Bilateral trade discussions recently encountered intense pressure from American leadership. Washington officials raised serious concerns regarding persistent bilateral trade deficits. Seoul representatives faced hard questions about market access for foreign agricultural goods. Furthermore, negotiations touched upon the rising financial burden of military upkeep. Alliance commitments require careful financial coordination between the allied capitals. Local exporters are watching these diplomatic exchanges with mounting anxiety. Strategic concessions might be necessary to avoid damaging tariffs on key industries. Policymakers must navigate these complex negotiations without undermining national economic security. Economic dependency on major partners complicates diplomatic leverage during summits. Finding mutually beneficial compromises remains essential for long-term alliance stability.",
+    "sentences": [
+      {
+        "en": "Bilateral trade discussions recently encountered intense pressure from American leadership.",
+        "ko": "양국 간 무역 논의는 최근 미국 지도부로부터 강한 압박에 직면했다."
+      },
+      {
+        "en": "Washington officials raised serious concerns regarding persistent bilateral trade deficits.",
+        "ko": "워싱턴 관료들은 지속되는 양자 무역 적자에 대해 심각한 우려를 제기했다."
+      },
+      {
+        "en": "Seoul representatives faced hard questions about market access for foreign agricultural goods.",
+        "ko": "서울 측 대표들은 외국산 농산물에 대한 시장 접근성에 관해 곤란한 질문에 직면했다."
+      },
+      {
+        "en": "Furthermore, negotiations touched upon the rising financial burden of military upkeep.",
+        "ko": "나아가 협상에서는 군사 유지비의 증가하는 재정적 부담도 다루어졌다."
+      },
+      {
+        "en": "Alliance commitments require careful financial coordination between the allied capitals.",
+        "ko": "동맹 약속은 동맹을 맺은 양국 수도 간의 신중한 재정적 조율을 요구한다."
+      },
+      {
+        "en": "Local exporters are watching these diplomatic exchanges with mounting anxiety.",
+        "ko": "국내 수출업체들은 이러한 외교적 공방을 고조되는 불안감 속에 지켜보고 있다."
+      },
+      {
+        "en": "Strategic concessions might be necessary to avoid damaging tariffs on key industries.",
+        "ko": "핵심 산업에 대한 피해를 주는 관세를 피하기 위해 전략적 양보가 필요할 수 있다."
+      },
+      {
+        "en": "Policymakers must navigate these complex negotiations without undermining national economic security.",
+        "ko": "정책 입안자들은 국가 경제 안보를 해치지 않으면서 이러한 복잡한 협상을 헤쳐 나가야 한다."
+      },
+      {
+        "en": "Economic dependency on major partners complicates diplomatic leverage during summits.",
+        "ko": "주요 파트너에 대한 경제적 의존은 정상회담 중 외교적 협상력을 복잡하게 만든다."
+      },
+      {
+        "en": "Finding mutually beneficial compromises remains essential for long-term alliance stability.",
+        "ko": "상호 호혜적인 타협점을 찾는 것은 장기적인 동맹 안정을 위해 여전히 필수적이다."
+      }
+    ],
+    "glossary": {
+      "bilateral": {
+        "meaning": "involving two nations or parties entering into a formal agreement or discussion",
+        "pos": "adjective"
+      },
+      "deficits": {
+        "meaning": "amounts by which spending or imports exceed income or exports over a period",
+        "pos": "noun"
+      },
+      "representatives": {
+        "meaning": "people chosen to speak and act on behalf of a government or organization",
+        "pos": "noun"
+      },
+      "furthermore": {
+        "meaning": "in addition to what has just been stated, introducing a supporting point",
+        "pos": "adverb"
+      },
+      "upkeep": {
+        "meaning": "the financial cost or process of keeping something in good working condition",
+        "pos": "noun"
+      },
+      "commitments": {
+        "meaning": "pledges or promises to fulfill certain duties or financial obligations",
+        "pos": "noun"
+      },
+      "coordination": {
+        "meaning": "the organization of different elements to work together effectively and smoothly",
+        "pos": "noun"
+      },
+      "exporters": {
+        "meaning": "companies that sell and send domestic goods to foreign countries for profit",
+        "pos": "noun"
+      },
+      "mount": {
+        "meaning": "to increase in intensity, quantity, or scale as time progresses",
+        "pos": "verb"
+      },
+      "anxiety": {
+        "meaning": "a feeling of worry, nervousness, or unease about an imminent event or outcome",
+        "pos": "noun"
+      },
+      "concessions": {
+        "meaning": "things that are granted or yielded in response to demands during negotiations",
+        "pos": "noun"
+      },
+      "tariffs": {
+        "meaning": "taxes or duties imposed by a government on imported goods from abroad",
+        "pos": "noun"
+      },
+      "navigate": {
+        "meaning": "to plan and direct the course of a complex political or business situation",
+        "pos": "verb"
+      },
+      "undermine": {
+        "meaning": "to damage or weaken the effectiveness or security of something gradually",
+        "pos": "verb"
+      },
+      "dependency": {
+        "meaning": "the state of relying heavily on someone or something else for support",
+        "pos": "noun"
+      },
+      "complicates": {
+        "meaning": "makes a situation much more difficult or harder to deal with successfully",
+        "pos": "verb"
+      },
+      "leverage": {
+        "meaning": "power or influence that can be used to achieve a desired outcome in talks",
+        "pos": "noun"
+      },
+      "summits": {
+        "meaning": "high-level meetings between leaders of different national governments",
+        "pos": "noun"
+      },
+      "mutually": {
+        "meaning": "in a way that is experienced or shared by two or more parties equally",
+        "pos": "adverb"
+      },
+      "stability": {
+        "meaning": "the state of being stable and unlikely to change or collapse suddenly",
+        "pos": "noun"
+      }
+    },
+    "questions": [
+      "What specific trade issues did American leadership press South Korea on during the summit?",
+      "How do local exporters view the diplomatic exchanges regarding trade and security?",
+      "How should South Korea handle American pressure concerning trade deficits and troop costs?"
+    ],
+    "modelAnswers": [
+      "American leadership pressed South Korea regarding persistent bilateral trade deficits and the rising financial upkeep costs of military defense.",
+      "Local exporters are watching these diplomatic exchanges with mounting anxiety because strategic concessions might lead to damaging tariffs.",
+      "South Korea should emphasize its strategic economic investments in the US while calmly negotiating fair burden-sharing terms to protect its core export industries."
+    ]
+  },
+  {
     "id": "cd-2026-12-22-1",
     "date": "2026-12-22",
     "rank": 1,
@@ -16335,1300 +17621,6 @@
       "They are planning to participate in the upcoming CES technology trade show.",
       "Their exhibits will highlight next-generation memory products designed for enterprise servers.",
       "They want to solidify their market dominance amidst fierce global competition in artificial intelligence hardware."
-    ]
-  },
-  {
-    "id": "cd-2026-12-08-1",
-    "date": "2026-12-08",
-    "rank": 1,
-    "category": "crypto",
-    "reads": "Crypto #1",
-    "hook": "전통 금융과 크립토 마켓의 융합을 보여주는 핵심 뉴스로, 스테이블코인 활용도를 파악하려는 실무자에게 매우 유익합니다.",
-    "url": "https://www.coindesk.com/markets/2026/12/07/nyse-owner-ice-turns-to-circle-s-usdc-for-futures-collateral-as-wall-street-embraces-longer-hours",
-    "title": "NYSE Owner ICE Adopts USDC for Futures Margin",
-    "source": "Daybreak Wire (based on CoinDesk)",
-    "passage": "Major traditional financial institutions are continuously adopting digital assets for margin requirements. The owner of the New York Stock Exchange recently integrated a popular stablecoin. Market participants can now utilize dollar-backed tokens as collateral for futures trading. This strategic move coincides with the broader industry trend of extended trading hours. Stock exchanges worldwide face increasing demand for round-the-clock market access. Traditional banking hours often create severe friction during volatile market events. Using blockchain-based collateral enables instant settlement without relying on legacy banking rails. Fintech product managers should observe how regulatory compliance governs these novel collateral frameworks. Institutional adoption of digital currencies accelerates the maturation of the entire financial ecosystem.",
-    "sentences": [
-      {
-        "en": "Major traditional financial institutions are continuously adopting digital assets for margin requirements.",
-        "ko": "주요 전통 금융 기관들은 증거금 요건을 위해 디지털 자산을 지속적으로 채택하고 있습니다."
-      },
-      {
-        "en": "The owner of the New York Stock Exchange recently integrated a popular stablecoin.",
-        "ko": "뉴욕증권거래소의 소유 회사가 최근 인기 있는 스테이블코인을 통합했습니다."
-      },
-      {
-        "en": "Market participants can now utilize dollar-backed tokens as collateral for futures trading.",
-        "ko": "시장 참여자들은 이제 선물 거래의 담보로 달러 연동 토큰을 활용할 수 있습니다."
-      },
-      {
-        "en": "This strategic move coincides with the broader industry trend of extended trading hours.",
-        "ko": "이번 전략적 조치는 연장된 거래 시간이라는 광범위한 업계 트렌드와 맞물려 있습니다."
-      },
-      {
-        "en": "Stock exchanges worldwide face increasing demand for round-the-clock market access.",
-        "ko": "전 세계 주식 거래소들은 24시간 시장 접근성에 대한 수요 증가에 직면해 있습니다."
-      },
-      {
-        "en": "Traditional banking hours often create severe friction during volatile market events.",
-        "ko": "전통적인 은행 영업 시간은 종종 변동성이 큰 시장 상황에서 심각한 마찰을 유발합니다."
-      },
-      {
-        "en": "Using blockchain-based collateral enables instant settlement without relying on legacy banking rails.",
-        "ko": "블록체인 기반 담보를 사용하면 기존 은행 망에 의존하지 않고 즉각적인 결제가 가능해집니다."
-      },
-      {
-        "en": "Fintech product managers should observe how regulatory compliance governs these novel collateral frameworks.",
-        "ko": "핀테크 기획자들은 규제 준수가 이러한 새로운 담보 프레임워크를 어떻게 규율하는지 관찰해야 합니다."
-      },
-      {
-        "en": "Institutional adoption of digital currencies accelerates the maturation of the entire financial ecosystem.",
-        "ko": "디지털 화폐의 기관 도입은 전체 금융 생태계의 성숙을 가속화합니다."
-      }
-    ],
-    "glossary": {
-      "institutions": {
-        "meaning": "large established organizations that operate within the financial or government sectors",
-        "pos": "noun"
-      },
-      "margin": {
-        "meaning": "money or assets deposited by a trader to cover potential losses",
-        "pos": "noun"
-      },
-      "integrated": {
-        "meaning": "combined different systems or components into a single cohesive whole",
-        "pos": "verb"
-      },
-      "collateral": {
-        "meaning": "assets pledged by a borrower to secure repayment of a loan",
-        "pos": "noun"
-      },
-      "coincides": {
-        "meaning": "happens at the exact same time as another event or trend",
-        "pos": "verb"
-      },
-      "extended": {
-        "meaning": "made longer or increased in duration beyond the usual limits",
-        "pos": "adjective"
-      },
-      "friction": {
-        "meaning": "unnecessary delays or obstacles that hinder smooth operational processes",
-        "pos": "noun"
-      },
-      "volatile": {
-        "meaning": "characterized by rapid and unpredictable changes in market prices",
-        "pos": "adjective"
-      },
-      "settlement": {
-        "meaning": "the final completion of a trade where funds and assets are officially transferred",
-        "pos": "noun"
-      },
-      "compliance": {
-        "meaning": "the act of obeying established laws regulations and internal guidelines",
-        "pos": "noun"
-      },
-      "ecosystem": {
-        "meaning": "a complex network of interconnected businesses operating in the same industry",
-        "pos": "noun"
-      },
-      "participants": {
-        "meaning": "individuals or entities that take an active part in a specific market",
-        "pos": "noun"
-      },
-      "utilize": {
-        "meaning": "make practical and effective use of available resources",
-        "pos": "verb"
-      },
-      "demands": {
-        "meaning": "firm requests or urgent requirements driven by market forces",
-        "pos": "noun"
-      },
-      "relaying": {
-        "meaning": "passing along information or funds through an intermediary network",
-        "pos": "verb"
-      },
-      "accelerates": {
-        "meaning": "causes a process to happen much faster than before",
-        "pos": "verb"
-      },
-      "maturation": {
-        "meaning": "the process of becoming fully developed and structurally stable",
-        "pos": "noun"
-      },
-      "novel": {
-        "meaning": "new and unusual in an interesting or innovative way",
-        "pos": "adjective"
-      },
-      "frameworks": {
-        "meaning": "basic supporting structures underlying a complex system or plan",
-        "pos": "noun"
-      },
-      "operations": {
-        "meaning": "the daily business activities required to keep a company running smoothly",
-        "pos": "noun"
-      },
-      "legacy": {
-        "meaning": "outdated computer systems or traditional procedures inherited from the past",
-        "pos": "adjective"
-      },
-      "continuous": {
-        "meaning": "forming an unbroken series with no interruptions or gaps",
-        "pos": "adjective"
-      }
-    },
-    "questions": [
-      "Which major exchange owner recently decided to accept USDC for futures collateral?",
-      "How does utilizing blockchain-based collateral help exchanges handle extended trading hours?",
-      "Do you think stablecoin integration by traditional stock exchanges will become a global standard?"
-    ],
-    "modelAnswers": [
-      "The owner of the New York Stock Exchange, ICE, recently decided to accept USDC for futures collateral.",
-      "It enables instant settlement without relying on traditional banking hours and legacy rails.",
-      "Yes, as global markets move toward 24-hour operations, instant crypto settlement will become essential."
-    ]
-  },
-  {
-    "id": "cd-2026-12-08-2",
-    "date": "2026-12-08",
-    "rank": 2,
-    "category": "crypto",
-    "reads": "Crypto #2",
-    "hook": "2027년 실물자산 토큰화(RWA) 시장의 핵심 과제를 짚어보며 상품 기획 전략을 세우는 데 도움을 줍니다.",
-    "url": "https://www.coindesk.com/business/2026/12/07/from-wall-street-s-trading-floors-to-collateral-3-tokenization-trends-for-2027",
-    "title": "Wall Street Faces 2027 RWA Liquidity Challenges",
-    "source": "Daybreak Wire (based on CoinDesk)",
-    "passage": "Tokenization experienced remarkable growth throughout the previous year. Financial institutions successfully proved the technical feasibility of blockchain records. Wall Street now confronts the difficult task of building deep liquidity pools. Attracting conservative investors onto public networks remains a primary strategic objective. Product managers must design seamless interfaces to bridge traditional finance and decentralized ledgers. Regulatory clarity will heavily influence how fast institutional capital enters these tokenized products. Fragmented secondary markets currently prevent efficient price discovery for many digital securities. Developers are working on interoperability solutions to connect isolated blockchain silos. The upcoming year will determine whether tokenized assets achieve widespread commercial adoption.",
-    "sentences": [
-      {
-        "en": "Tokenization experienced remarkable growth throughout the previous year.",
-        "ko": "토큰화는 작년 한 해 동안 놀라운 성장을 경험했습니다."
-      },
-      {
-        "en": "Financial institutions successfully proved the technical feasibility of blockchain records.",
-        "ko": "금융 기관들은 블록체인 기록의 기술적 타당성을 성공적으로 입증했습니다."
-      },
-      {
-        "en": "Wall Street now confronts the difficult task of building deep liquidity pools.",
-        "ko": "월스트리트는 이제 깊은 유동성 풀을 구축해야 하는 어려운 과제에 직면해 있습니다."
-      },
-      {
-        "en": "Attracting conservative investors onto public networks remains a primary strategic objective.",
-        "ko": "보수적인 투자자들을 퍼블릭 네트워크로 유치하는 것이 주요 전략적 목표로 남아 있습니다."
-      },
-      {
-        "en": "Product managers must design seamless interfaces to bridge traditional finance and decentralized ledgers.",
-        "ko": "상품 기획자들은 전통 금융과 탈중앙화 원장을 연결하는 매끄러운 인터페이스를 설계해야 합니다."
-      },
-      {
-        "en": "Regulatory clarity will heavily influence how fast institutional capital enters these tokenized products.",
-        "ko": "규제 명확성은 기관 자금이 이러한 토큰화 상품으로 유입되는 속도에 큰 영향을 미칠 것입니다."
-      },
-      {
-        "en": "Fragmented secondary markets currently prevent efficient price discovery for many digital securities.",
-        "ko": "분절된 2차 시장은 현재 많은 디지털 증권의 효율적인 가격 발견을 방해하고 있습니다."
-      },
-      {
-        "en": "Developers are working on interoperability solutions to connect isolated blockchain silos.",
-        "ko": "개발자들은 고립된 블록체인 사일로를 연결하기 위한 상호운용성 솔루션을 개발하고 있습니다."
-      },
-      {
-        "en": "The upcoming year will determine whether tokenized assets achieve widespread commercial adoption.",
-        "ko": "다가오는 해는 토큰화된 자산이 광범위한 상업적 채택을 달성할 수 있을지 결정할 것입니다."
-      }
-    ],
-    "glossary": {
-      "remarkable": {
-        "meaning": "worthy of attention because of being unusual or exceptionally good",
-        "pos": "adjective"
-      },
-      "feasibility": {
-        "meaning": "the state of being easily or conveniently achievable",
-        "pos": "noun"
-      },
-      "confronts": {
-        "meaning": "faces up to and deals with a difficult problem or task",
-        "pos": "verb"
-      },
-      "liquidity": {
-        "meaning": "The ease with which financial holdings can be quickly converted into cash.",
-        "pos": "noun"
-      },
-      "conservative": {
-        "meaning": "unwilling to take risks and preferring traditional safe approaches",
-        "pos": "adjective"
-      },
-      "objective": {
-        "meaning": "a specific result that a person or organization aims to achieve",
-        "pos": "noun"
-      },
-      "seamless": {
-        "meaning": "smooth and continuous with no apparent gaps or spaces between parts",
-        "pos": "adjective"
-      },
-      "fragmented": {
-        "meaning": "divided into small separate parts and lacking unity or cohesion",
-        "pos": "adjective"
-      },
-      "interoperability": {
-        "meaning": "the ability of different computer systems to communicate and exchange data",
-        "pos": "noun"
-      },
-      "isolated": {
-        "meaning": "far away from other places buildings or connected networks",
-        "pos": "adjective"
-      },
-      "commercial": {
-        "meaning": "concerned with or engaged in making financial profit from operations",
-        "pos": "adjective"
-      },
-      "experienced": {
-        "meaning": "having knowledge or skill derived from past participation in events",
-        "pos": "verb"
-      },
-      "records": {
-        "meaning": "written accounts of events or transactions kept for historical reference",
-        "pos": "noun"
-      },
-      "task": {
-        "meaning": "a piece of work that needs to be done under specific conditions",
-        "pos": "noun"
-      },
-      "attracting": {
-        "meaning": "causing someone to choose to come to or participate in something",
-        "pos": "verb"
-      },
-      "interfaces": {
-        "meaning": "points where two systems or users meet and interact",
-        "pos": "noun"
-      },
-      "clarity": {
-        "meaning": "the quality of being transparent and easy to understand",
-        "pos": "noun"
-      },
-      "influence": {
-        "meaning": "the capacity to have an effect on the character or behavior of someone",
-        "pos": "verb"
-      },
-      "discovery": {
-        "meaning": "the process of finding out the true value of an asset",
-        "pos": "noun"
-      },
-      "solutions": {
-        "meaning": "means of solving a problem or dealing with a difficult situation",
-        "pos": "noun"
-      },
-      "widespread": {
-        "meaning": "found or distributed over a large area or among many people",
-        "pos": "adjective"
-      }
-    },
-    "questions": [
-      "What is the main task Wall Street faces regarding tokenization after proving its technical feasibility?",
-      "What does the word 'fragmented' mean in the context of secondary markets?",
-      "How can product managers help overcome the challenges of bringing conservative investors into tokenized assets?"
-    ],
-    "modelAnswers": [
-      "Wall Street now faces the task of building deep liquidity pools and bringing new investors onchain.",
-      "It means divided into separate parts, which currently prevents efficient price discovery.",
-      "They can design seamless user interfaces and collaborate with regulators to ensure compliance and trust."
-    ]
-  },
-  {
-    "id": "cd-2026-12-08-3",
-    "date": "2026-12-08",
-    "rank": 3,
-    "category": "crypto",
-    "reads": "Crypto #3",
-    "hook": "미 규제 당국의 수장 교체 뉴스로, 크립토와 토큰화 규제 방향성을 예측하려는 이들에게 필수적인 정보입니다.",
-    "url": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
-    "title": "US Senate Advances Key SEC and CFTC Nominees",
-    "source": "Daybreak Wire (based on CoinDesk)",
-    "passage": "The United States Senate recently advanced important regulatory nominees toward final confirmation. These agencies take primary responsibility for overseeing digital assets and market structures. The confirmation batch includes candidates who will shape future policy on tokenization. Industry leaders closely monitor these appointments to anticipate upcoming compliance enforcement. Clear regulatory guidance remains essential for fintech companies planning long-term investments. Prediction markets and crypto exchanges expect more structured oversight under new leadership. Market participants hope these officials will establish balanced rules fostering innovation. Navigating shifting legal landscapes requires constant communication between regulators and private firms.",
-    "sentences": [
-      {
-        "en": "The United States Senate recently advanced important regulatory nominees toward final confirmation.",
-        "ko": "미국 상원은 최근 중요한 규제 후보자들을 최종 인준을 향해 진전시켰습니다."
-      },
-      {
-        "en": "These agencies take primary responsibility for overseeing digital assets and market structures.",
-        "ko": "이 기관들은 디지털 자산과 시장 구조를 감독하는 최우선 책임을 집니다."
-      },
-      {
-        "en": "The confirmation batch includes candidates who will shape future policy on tokenization.",
-        "ko": "이번 인준 대상에는 토큰화에 관한 미래 정책을 형성할 후보들이 포함되어 있습니다."
-      },
-      {
-        "en": "Industry leaders closely monitor these appointments to anticipate upcoming compliance enforcement.",
-        "ko": "업계 리더들은 다가오는 규제 집행을 예측하기 위해 이러한 임명 인사를 면밀히 모니터링합니다."
-      },
-      {
-        "en": "Clear regulatory guidance remains essential for fintech companies planning long-term investments.",
-        "ko": "명확한 규제 가이드라인은 장기 투자를 계획하는 핀테크 기업들에게 여전히 필수적입니다."
-      },
-      {
-        "en": "Prediction markets and crypto exchanges expect more structured oversight under new leadership.",
-        "ko": "예측 시장과 크립토 거래소들은 새로운 리더십 하에 더 체계적인 감독을 기대하고 있습니다."
-      },
-      {
-        "en": "Market participants hope these officials will establish balanced rules fostering innovation.",
-        "ko": "시장 참여자들은 이 고위 인사들이 혁신을 촉진하는 균형 잡힌 규칙을 제정하기를 희망합니다."
-      },
-      {
-        "en": "Navigating shifting legal landscapes requires constant communication between regulators and private firms.",
-        "ko": "변화하는 법적 환경을 헤쳐나가는 것은 규제 기관과 민간 기업 간의 지속적인 소통을 요구합니다."
-      }
-    ],
-    "glossary": {
-      "nominees": {
-        "meaning": "people who have been formally proposed for a political appointment",
-        "pos": "noun"
-      },
-      "confirmation": {
-        "meaning": "the formal approval of a government appointment by a legislative body",
-        "pos": "noun"
-      },
-      "agencies": {
-        "meaning": "governmental organizations established for a specific administrative purpose",
-        "pos": "noun"
-      },
-      "overseeing": {
-        "meaning": "supervising the progress of an operation or organization to ensure correctness",
-        "pos": "verb"
-      },
-      "batch": {
-        "meaning": "a quantity of things or people dealt with together at the same time",
-        "pos": "noun"
-      },
-      "appointments": {
-        "meaning": "jobs or positions officially given to chosen individuals",
-        "pos": "noun"
-      },
-      "anticipate": {
-        "meaning": "regard as probable and expect or predict an upcoming event",
-        "pos": "verb"
-      },
-      "enforcement": {
-        "meaning": "the act of compelling observance of or compliance with laws",
-        "pos": "noun"
-      },
-      "guidance": {
-        "meaning": "advice or information aimed at resolving a problem or difficulty",
-        "pos": "noun"
-      },
-      "structured": {
-        "meaning": "arranged or organized according to a clear and definite plan",
-        "pos": "adjective"
-      },
-      "leadership": {
-        "meaning": "the action of leading a group of people or an organization",
-        "pos": "noun"
-      },
-      "officials": {
-        "meaning": "people holding public office or holding administrative positions",
-        "pos": "noun"
-      },
-      "fostering": {
-        "meaning": "encouraging the development of something favorable over time",
-        "pos": "verb"
-      },
-      "innovation": {
-        "meaning": "the creation of new methods ideas or products in an industry",
-        "pos": "noun"
-      },
-      "navigating": {
-        "meaning": "planning and directing the course of an enterprise through complex conditions",
-        "pos": "verb"
-      },
-      "landscapes": {
-        "meaning": "the distinct overall environments or spheres of activity in a sector",
-        "pos": "noun"
-      },
-      "advanced": {
-        "meaning": "moved forward or progressed to a more developed stage",
-        "pos": "verb"
-      },
-      "responsibility": {
-        "meaning": "the state of having a duty to deal with something important",
-        "pos": "noun"
-      },
-      "include": {
-        "meaning": "comprise or contain as part of a whole group",
-        "pos": "verb"
-      },
-      "monitor": {
-        "meaning": "observe and check the progress or quality of something over time",
-        "pos": "verb"
-      }
-    },
-    "questions": [
-      "Which two regulatory agencies are receiving new commissioners through the Senate confirmation vote?",
-      "What does the word 'enforcement' mean in the context of financial regulations?",
-      "Why is clear regulatory guidance important for fintech companies planning long-term investments?"
-    ],
-    "modelAnswers": [
-      "The SEC and the CFTC are receiving new commissioners.",
-      "It refers to the act of compelling compliance with laws and rules established by regulators.",
-      "It reduces legal uncertainty, allowing companies to build sustainable products without fear of sudden penalties."
-    ]
-  },
-  {
-    "id": "ec-2026-12-08-1",
-    "date": "2026-12-08",
-    "rank": 4,
-    "category": "economy",
-    "reads": "Economy #1",
-    "hook": "일론 머스크의 테슬라와 스페이스X 메가 합병이 무산된 배경과 주식 시장 영향을 분석합니다.",
-    "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
-    "title": "Tesla and SpaceX Call Off Mega Merger Talks",
-    "source": "Daybreak Wire (based on business news)",
-    "passage": "Elon Musk shocked global markets by abruptly ending talks to merge his two largest companies. Tesla and SpaceX officials concluded that valuation gaps created an insurmountable hurdle. Shareholders from both sides expressed profound relief after hearing about the terminated negotiations. The proposed business combination would have formed one of the largest corporate entities in history. Analysts noted that combining automotive manufacturing with aerospace technology introduces complex governance challenges. Investors closely watched how individual stock prices reacted to the sudden strategic shift. Regulatory scrutiny would also have been intense given the sheer scale of the merger. Musk now plans to keep the firms operating independently to pursue their respective long-term missions. Market participants will continue monitoring capital allocation strategies for any future surprises.",
-    "sentences": [
-      {
-        "en": "Elon Musk shocked global markets by abruptly ending talks to merge his two largest companies.",
-        "ko": "일론 머스크는 자신의 두 거대 기업을 합병하려는 협상을 갑자기 중단하여 글로벌 시장을 충격에 빠뜨렸습니다."
-      },
-      {
-        "en": "Tesla and SpaceX officials concluded that valuation gaps created an insurmountable hurdle.",
-        "ko": "테슬라와 스페이스X 관계자들은 가치 평가 차이가 넘을 수 없는 장애물을 만들었다고 결론지었습니다."
-      },
-      {
-        "en": "Shareholders from both sides expressed profound relief after hearing about the terminated negotiations.",
-        "ko": "양측 주주들은 협상 결렬 소식을 들은 후 깊은 안도감을 표명했습니다."
-      },
-      {
-        "en": "The proposed business combination would have formed one of the largest corporate entities in history.",
-        "ko": "제안된 기업 결합은 역사상 가장 큰 법인 중 하나를 형성했을 것입니다."
-      },
-      {
-        "en": "Analysts noted that combining automotive manufacturing with aerospace technology introduces complex governance challenges.",
-        "ko": "분석가들은 자동차 제조와 항공우주 기술을 결합하는 것이 복잡한 지배구조 문제를 야기한다고 지적했습니다."
-      },
-      {
-        "en": "Investors closely watched how individual stock prices reacted to the sudden strategic shift.",
-        "ko": "투자자들은 개별 주가가 갑작스러운 전략적 변화에 어떻게 반응하는지 예의주시했습니다."
-      },
-      {
-        "en": "Regulatory scrutiny would also have been intense given the sheer scale of the merger.",
-        "ko": "합병의 엄청난 규모를 고려할 때 규제 당국의 감시 또한 강했을 것입니다."
-      },
-      {
-        "en": "Musk now plans to keep the firms operating independently to pursue their respective long-term missions.",
-        "ko": "머스크는 이제 각자의 장기적인 임무를 추구하기 위해 두 회사를 독립적으로 운영할 계획입니다."
-      },
-      {
-        "en": "Market participants will continue monitoring capital allocation strategies for any future surprises.",
-        "ko": "시장 참여자들은 향후 예상치 못한 변화에 대비해 자본 배분 전략을 계속 모니터링할 것입니다."
-      }
-    ],
-    "glossary": {
-      "abruptly": {
-        "meaning": "Happening suddenly and without any prior warning or preparation from the people involved.",
-        "pos": "adverb"
-      },
-      "merger": {
-        "meaning": "The combining of two separate commercial organizations into a single larger corporate entity.",
-        "pos": "noun"
-      },
-      "valuation": {
-        "meaning": "An estimation of how much a specific business or asset is financially worth today.",
-        "pos": "noun"
-      },
-      "hurdle": {
-        "meaning": "A difficult problem or obstacle that must be overcome to achieve a specific goal.",
-        "pos": "noun"
-      },
-      "terminated": {
-        "meaning": "Brought to an end before a planned completion date by official decision.",
-        "pos": "adjective"
-      },
-      "negotiations": {
-        "meaning": "Formal discussions between opposing parties aiming to reach a mutually acceptable agreement.",
-        "pos": "noun"
-      },
-      "combination": {
-        "meaning": "The act of joining two or more distinct elements to form a unified whole.",
-        "pos": "noun"
-      },
-      "entities": {
-        "meaning": "Independent organizations or legal bodies that exist distinctly with their own rights.",
-        "pos": "noun"
-      },
-      "governance": {
-        "meaning": "The framework of rules and practices by which a board directs and controls enterprises.",
-        "pos": "noun"
-      },
-      "scrutiny": {
-        "meaning": "Critical observation and careful examination conducted by authorities or the public.",
-        "pos": "noun"
-      },
-      "independent": {
-        "meaning": "Free from outside control or external influence in daily operations and choices.",
-        "pos": "adjective"
-      },
-      "respective": {
-        "meaning": "Relating separately to each individual person or thing mentioned in a sequence.",
-        "pos": "adjective"
-      },
-      "allocation": {
-        "meaning": "The process of distributing financial resources or duties for a specific purpose.",
-        "pos": "noun"
-      },
-      "participants": {
-        "meaning": "Individuals or groups who take an active part in a shared activity or market.",
-        "pos": "noun"
-      },
-      "monitoring": {
-        "meaning": "Observing and checking the progress or quality of something over a period.",
-        "pos": "verb"
-      },
-      "surprises": {
-        "meaning": "Unexpected events or announcements that catch people off guard in daily trading.",
-        "pos": "noun"
-      },
-      "strategies": {
-        "meaning": "Carefully designed long-term plans intended to achieve particular business targets.",
-        "pos": "noun"
-      },
-      "aerospace": {
-        "meaning": "The branch of technology and industry concerned with aviation and space flight.",
-        "pos": "noun"
-      },
-      "automotive": {
-        "meaning": "Relating to the design, production, and sale of motor vehicles for transport.",
-        "pos": "adjective"
-      },
-      "profound": {
-        "meaning": "Very great or intense in degree, often describing an emotional state or impact.",
-        "pos": "adjective"
-      },
-      "concluded": {
-        "meaning": "Reached a final decision or opinion after careful thought and deliberation.",
-        "pos": "verb"
-      }
-    },
-    "questions": [
-      "What was the primary sticking point that caused Tesla and SpaceX to call off their talks?",
-      "How is the term 'valuation' defined in the context of corporate financial negotiations?",
-      "Do you think separating high-tech ventures like SpaceX and Tesla is better for long-term innovation? Why?"
-    ],
-    "modelAnswers": [
-      "The primary sticking point was disagreement over the financial valuation of the two companies.",
-      "Valuation refers to the estimation of how much a specific business or asset is financially worth.",
-      "Yes, keeping them separate allows each management team to focus on its specific engineering challenges without distraction."
-    ]
-  },
-  {
-    "id": "ec-2026-12-08-2",
-    "date": "2026-12-08",
-    "rank": 5,
-    "category": "economy",
-    "reads": "Economy #2",
-    "hook": "독일 자동차 산업의 주문 급감과 메르세데스의 근무 시간 유연화 조치를 살펴봅니다.",
-    "url": "https://www.theguardian.com/business/2026/dec/07/german-car-industry-orders-slump-mercedes-35-hour-week",
-    "title": "German Automakers Face Deepening Order Slump",
-    "source": "Daybreak Wire (based on business news)",
-    "passage": "European automotive manufacturers are experiencing a severe downturn in new vehicle orders. Official data reveals a steep monthly decline across major German assembly plants. Weak consumer demand and fierce global competition continue to pressure traditional carmakers. Mercedes recently reached a crucial agreement to suspend its traditional thirty-five-hour workweek. Executives hope this flexibility will restore operational efficiency during turbulent economic periods. Labor unions expressed hesitation regarding changes to long-standing worker protection agreements. Transitioning factories toward electric vehicle production requires massive capital expenditures. Global supply chain bottlenecks have further complicated production schedules for luxury brands. Industry leaders urge policymakers to provide stronger incentives for domestic vehicle adoption.",
-    "sentences": [
-      {
-        "en": "European automotive manufacturers are experiencing a severe downturn in new vehicle orders.",
-        "ko": "유럽 자동차 제조업체들은 신차 주문에서 심각한 침체를 겪고 있습니다."
-      },
-      {
-        "en": "Official data reveals a steep monthly decline across major German assembly plants.",
-        "ko": "공식 데이터에 따르면 주요 독일 조립 공장에서 가파른 월별 감소세가 나타났습니다."
-      },
-      {
-        "en": "Weak consumer demand and fierce global competition continue to pressure traditional carmakers.",
-        "ko": "약화된 소비자 수요와 치열한 글로벌 경쟁이 전통적인 자동차 제조사들을 계속 압박하고 있습니다."
-      },
-      {
-        "en": "Mercedes recently reached a crucial agreement to suspend its traditional thirty-five-hour workweek.",
-        "ko": "메르세데스는 최근 전통적인 주 35시간 근무제를 유예하기로 하는 중대한 합의에 도달했습니다."
-      },
-      {
-        "en": "Executives hope this flexibility will restore operational efficiency during turbulent economic periods.",
-        "ko": "경영진들은 이러한 유연성이 혼란스러운 경제 시기에 운영 효율성을 회복시켜 주기를 바라고 있습니다."
-      },
-      {
-        "en": "Labor unions expressed hesitation regarding changes to long-standing worker protection agreements.",
-        "ko": "노동조합들은 오랜 기간 유지되어 온 노동자 보호 협정의 변경에 대해 주저하는 태도를 보였습니다."
-      },
-      {
-        "en": "Transitioning factories toward electric vehicle production requires massive capital expenditures.",
-        "ko": "공장을 전기차 생산 체제로 전환하려면 막대한 자본 지출이 필요합니다."
-      },
-      {
-        "en": "Global supply chain bottlenecks have further complicated production schedules for luxury brands.",
-        "ko": "글로벌 공급망 병목 현상은 럭셔리 브랜드의 생산 일정을 더욱 복잡하게 만들었습니다."
-      },
-      {
-        "en": "Industry leaders urge policymakers to provide stronger incentives for domestic vehicle adoption.",
-        "ko": "업계 리더들은 정책 입안자들에게 국내 차량 채택을 위한 더 강력한 인센티브를 제공할 것을 촉구합니다."
-      }
-    ],
-    "glossary": {
-      "automotive": {
-        "meaning": "Relating to the design, production, and sale of motor vehicles for transport.",
-        "pos": "adjective"
-      },
-      "downturn": {
-        "meaning": "A significant decline in economic activity or business performance within a sector.",
-        "pos": "noun"
-      },
-      "decline": {
-        "meaning": "A continuous reduction in the quality, quantity, or value of a metric.",
-        "pos": "noun"
-      },
-      "fierce": {
-        "meaning": "Extremely aggressive, intense, or powerful in terms of market competition.",
-        "pos": "adjective"
-      },
-      "suspend": {
-        "meaning": "To temporarily stop or pause an agreement or operational rule for a period.",
-        "pos": "verb"
-      },
-      "flexibility": {
-        "meaning": "The quality of bending easily or adapting smoothly to changing circumstances.",
-        "pos": "noun"
-      },
-      "operational": {
-        "meaning": "Connected with the way a business is run on a daily routine basis.",
-        "pos": "adjective"
-      },
-      "efficiency": {
-        "meaning": "The ability to accomplish tasks with minimum wasted effort and expense.",
-        "pos": "noun"
-      },
-      "turbulent": {
-        "meaning": "Characterized by conflict, disorder, or confusion with little stability.",
-        "pos": "adjective"
-      },
-      "hesitation": {
-        "meaning": "A delay in action or speech caused by doubt, fear, or cautious concern.",
-        "pos": "noun"
-      },
-      "expenditures": {
-        "meaning": "The action of spending funds or money on equipment and infrastructure.",
-        "pos": "noun"
-      },
-      "bottlenecks": {
-        "meaning": "Points of congestion in a production process that slow down total output.",
-        "pos": "noun"
-      },
-      "incentives": {
-        "meaning": "Things that motivate or encourage people to take specific economic actions.",
-        "pos": "noun"
-      },
-      "adoption": {
-        "meaning": "The action of taking up and starting to use a new product or practice.",
-        "pos": "noun"
-      },
-      "policymakers": {
-        "meaning": "Government officials responsible for making new laws and economic rules.",
-        "pos": "noun"
-      },
-      "executives": {
-        "meaning": "Senior managers who hold high-ranking decision-making powers in a corporation.",
-        "pos": "noun"
-      },
-      "agreements": {
-        "meaning": "Pacts or arrangements reached formally between two or more opposing groups.",
-        "pos": "noun"
-      },
-      "schedules": {
-        "meaning": "Plans giving times for events and planned stages of industrial manufacturing.",
-        "pos": "noun"
-      },
-      "transitioning": {
-        "meaning": "Changing smoothly from one state, system, or type of production to another.",
-        "pos": "verb"
-      },
-      "competition": {
-        "meaning": "The activity of striving against rivals for market share and customer loyalty.",
-        "pos": "noun"
-      }
-    },
-    "questions": [
-      "What specific agreement did Mercedes reach to cope with the German car industry slowdown?",
-      "What does the term 'efficiency' mean in the context of running modern industrial factories?",
-      "How can traditional automakers successfully balance labor rights with the need for operational cost cuts?"
-    ],
-    "modelAnswers": [
-      "Mercedes agreed to suspend its traditional thirty-five-hour workweek to restore operational flexibility.",
-      "Efficiency refers to the ability to accomplish production tasks with minimal wasted effort and expense.",
-      "Firms should offer stock options or profit-sharing schemes to workers in exchange for temporary flexibility."
-    ]
-  },
-  {
-    "id": "ec-2026-12-08-3",
-    "date": "2026-12-08",
-    "rank": 6,
-    "category": "economy",
-    "reads": "Economy #3",
-    "hook": "비디오게임 'GTA 6' 출시가 영국 카드 지출 기록 경신에 미친 영향을 분석합니다.",
-    "url": "https://www.theguardian.com/business/2026/dec/08/grand-theft-auto-vi-uk-card-spending-november-barclays-transactions",
-    "title": "Grand Theft Auto VI Boosts UK Retail Spending",
-    "source": "Daybreak Wire (based on business news)",
-    "passage": "British retail transactions surged unexpectedly following the much-anticipated release of a major video game. Barclays reported that overall card spending climbed to its highest level in eighteen months. Consumers opened their wallets wider to purchase entertainment products and related merchandise. This gaming blockbuster provided a timely boost for struggling high street merchants. Economists noted that discretionary spending often defies broader pessimistic consumer trends. Retailers hope this late-year momentum will persist through the critical holiday shopping season. Digital downloads combined with physical disk purchases generated record-breaking initial revenue. Analysts cautioned that single entertainment hits cannot permanently fix underlying household budget strains. Nevertheless, merchants welcomed the sudden influx of customer traffic across national shopping districts.",
-    "sentences": [
-      {
-        "en": "British retail transactions surged unexpectedly following the much-anticipated release of a major video game.",
-        "ko": "기대작 비디오 게임의 출시 이후 영국 소매 거래가 예상외로 급증했습니다."
-      },
-      {
-        "en": "Barclays reported that overall card spending climbed to its highest level in eighteen months.",
-        "ko": "바클레이즈는 전체 카드 지출이 18개월 만에 최고 수준으로 올랐다고 보고했습니다."
-      },
-      {
-        "en": "Consumers opened their wallets wider to purchase entertainment products and related merchandise.",
-        "ko": "소비자들은 엔터테인먼트 상품과 관련 상품을 구매하기 위해 지갑을 더 활짝 열었습니다."
-      },
-      {
-        "en": "This gaming blockbuster provided a timely boost for struggling high street merchants.",
-        "ko": "이번 대작 게임은 어려움을 겪는 번화가 상인들에게 시기적절한 활력을 불어넣었습니다."
-      },
-      {
-        "en": "Economists noted that discretionary spending often defies broader pessimistic consumer trends.",
-        "ko": "경제학자들은 재량 지출이 종종 일반적인 비관적 소비 추세를 거스른다고 지적했습니다."
-      },
-      {
-        "en": "Retailers hope this late-year momentum will persist through the critical holiday shopping season.",
-        "ko": "소매업체들은 이러한 연말 모멘텀이 중요한 연휴 쇼핑 시즌 동안 지속되기를 바랍니다."
-      },
-      {
-        "en": "Digital downloads combined with physical disk purchases generated record-breaking initial revenue.",
-        "ko": "디지털 다운로드와 실물 디스크 구매가 결합하여 기록적인 초기 매출을 창출했습니다."
-      },
-      {
-        "en": "Analysts cautioned that single entertainment hits cannot permanently fix underlying household budget strains.",
-        "ko": "분석가들은 단일 엔터테인먼트 히트작이 가계 예산의 근본적인 압박을 영구적으로 해결할 수는 없다고 경고했습니다."
-      },
-      {
-        "en": "Nevertheless, merchants welcomed the sudden influx of customer traffic across national shopping districts.",
-        "ko": "그럼에도 불구하고 상인들은 전국 쇼핑가의 갑작스러운 고객 유입을 환영했습니다."
-      }
-    ],
-    "glossary": {
-      "transactions": {
-        "meaning": "Instances of buying or selling something, typically recorded via payment cards.",
-        "pos": "noun"
-      },
-      "surged": {
-        "meaning": "Increased very quickly and suddenly to a significantly higher level.",
-        "pos": "verb"
-      },
-      "anticipated": {
-        "meaning": "Expected or looked forward to with eagerness by the public beforehand.",
-        "pos": "adjective"
-      },
-      "merchandise": {
-        "meaning": "Goods that are bought and sold in retail stores and digital storefronts.",
-        "pos": "noun"
-      },
-      "blockbuster": {
-        "meaning": "A hugely successful product that achieves massive commercial popularity quickly.",
-        "pos": "noun"
-      },
-      "timely": {
-        "meaning": "Occurring at a particularly advantageous or appropriate moment in time.",
-        "pos": "adjective"
-      },
-      "discretionary": {
-        "meaning": "Available for use at the individual's own judgment, typically for non-essential items.",
-        "pos": "adjective"
-      },
-      "defies": {
-        "meaning": "Openly resists or refuses to obey expected patterns or economic rules.",
-        "pos": "verb"
-      },
-      "pessimistic": {
-        "meaning": "Tending to see the worst aspect of things or believe the worst will happen.",
-        "pos": "adjective"
-      },
-      "momentum": {
-        "meaning": "The impetus gained by a moving process or growing commercial trend.",
-        "pos": "noun"
-      },
-      "persist": {
-        "meaning": "To continue firmly in a course of action despite challenges or obstacles.",
-        "pos": "verb"
-      },
-      "revenue": {
-        "meaning": "The total amount of income brought in by a company's business activities.",
-        "pos": "noun"
-      },
-      "underlying": {
-        "meaning": "Significant beneath the surface, forming the basis of a problem or trend.",
-        "pos": "adjective"
-      },
-      "strains": {
-        "meaning": "Pressures or tensions suffered by households due to financial limitations.",
-        "pos": "noun"
-      },
-      "influx": {
-        "meaning": "An arrival or inward flow of a large number of people or funds.",
-        "pos": "noun"
-      },
-      "merchants": {
-        "meaning": "People or businesses involved in wholesale or retail trade of goods.",
-        "pos": "noun"
-      },
-      "entertainment": {
-        "meaning": "Action providing amusement, enjoyment, or leisure engagement for consumers.",
-        "pos": "noun"
-      },
-      "purchases": {
-        "meaning": "Acts of acquiring goods or services by paying money to sellers.",
-        "pos": "noun"
-      },
-      "economists": {
-        "meaning": "Experts who study the production, distribution, and consumption of goods.",
-        "pos": "noun"
-      },
-      "cautioned": {
-        "meaning": "Warned someone about potential risks or dangers regarding future outcomes.",
-        "pos": "verb"
-      },
-      "generates": {
-        "meaning": "Produces or creates something such as economic value or income.",
-        "pos": "verb"
-      }
-    },
-    "questions": [
-      "What specific data source and retail milestone were reported regarding UK card spending in November?",
-      "What does the term 'discretionary' mean when describing household spending habits?",
-      "Do you think blockbuster entertainment releases are reliable indicators of overall consumer economic health? Why?"
-    ],
-    "modelAnswers": [
-      "Barclays reported that card spending climbed to its highest level in eighteen months.",
-      "Discretionary describes spending on non-essential items chosen at the individual's own judgment.",
-      "No, blockbuster spending is often isolated to entertainment and does not reflect necessities like groceries and utilities."
-    ]
-  },
-  {
-    "id": "kr-2026-12-08-1",
-    "date": "2026-12-08",
-    "rank": 7,
-    "category": "korea",
-    "reads": "Korea #1",
-    "hook": "SK텔레콤이 국산 AI 반도체를 상용화하며 소버린 AI 역량을 강화하는 소식입니다.",
-    "url": "https://www.koreatimes.co.kr/business/companies/20261208/sk-telecom-brings-homegrown-ai-chips-into-commercial-services",
-    "title": "SK Telecom Deploys Local AI Chips for Services",
-    "source": "Daybreak Wire (based on Korean business press)",
-    "passage": "SK Telecom recently introduced homegrown artificial intelligence chips into its commercial service infrastructure. The telecommunications giant deployed forty servers powered by a prominent local semiconductor startup. This strategic move aims to strengthen the nation's technological independence and sovereign capabilities. Heavy reliance on foreign hardware creates vulnerability in the rapidly evolving technology sector. By utilizing local silicon, firms can reduce costs and optimize performance for specific algorithms. Industry observers expect this deployment to pave the way for broader commercial adoption. Building a complete domestic ecosystem requires collaboration between major operators and agile chip designers. The government strongly supports initiatives designed to secure a competitive edge in advanced computing. Global tech markets watch these developments closely to gauge Asia's hardware production potential.",
-    "sentences": [
-      {
-        "en": "SK Telecom recently introduced homegrown artificial intelligence chips into its commercial service infrastructure.",
-        "ko": "SK텔레콤은 최근 상용 서비스 인프라에 국산 인공지능 칩을 도입했습니다."
-      },
-      {
-        "en": "The telecommunications giant deployed forty servers powered by a prominent local semiconductor startup.",
-        "ko": "이 통신 거인은 저명한 국내 반도체 스타트업이 구동하는 서버 40대를 배치했습니다."
-      },
-      {
-        "en": "This strategic move aims to strengthen the nation's technological independence and sovereign capabilities.",
-        "ko": "이번 전략적 조치는 국가의 기술적 독립성과 주권 역량을 강화하는 것을 목표로 합니다."
-      },
-      {
-        "en": "Heavy reliance on foreign hardware creates vulnerability in the rapidly evolving technology sector.",
-        "ko": "외산 하드웨어에 대한 과도한 의존은 급변하는 기술 부문에서 취약성을 야기합니다."
-      },
-      {
-        "en": "By utilizing local silicon, firms can reduce costs and optimize performance for specific algorithms.",
-        "ko": "국산 실리콘을 활용함으로써 기업들은 비용을 절감하고 특정 알고리즘에 맞게 성능을 최적화할 수 있습니다."
-      },
-      {
-        "en": "Industry observers expect this deployment to pave the way for broader commercial adoption.",
-        "ko": "업계 관측통들은 이번 배치가 더 넓은 상용 채택의 길을 닦을 것으로 예상합니다."
-      },
-      {
-        "en": "Building a complete domestic ecosystem requires collaboration between major operators and agile chip designers.",
-        "ko": "완전한 국내 생태계를 구축하려면 대형 통신사와 민첩한 칩 설계사 간의 협업이 필요합니다."
-      },
-      {
-        "en": "The government strongly supports initiatives designed to secure a competitive edge in advanced computing.",
-        "ko": "정부는 첨단 컴퓨팅 분야에서 경쟁 우위를 확보하도록 설계된 이니셔티브를 강력히 지원합니다."
-      },
-      {
-        "en": "Global tech markets watch these developments closely to gauge Asia's hardware production potential.",
-        "ko": "글로벌 기술 시장은 아시아의 하드웨어 생산 잠재력을 가늠하기 위해 이러한 전개 과정을 예의주시합니다."
-      }
-    ],
-    "glossary": {
-      "homegrown": {
-        "meaning": "developed within a specific country or local region rather than imported from abroad",
-        "pos": "adjective"
-      },
-      "infrastructure": {
-        "meaning": "the basic physical systems and structures needed for a business or society to function properly",
-        "pos": "noun"
-      },
-      "prominent": {
-        "meaning": "important enough to be easily noticed and recognized by many people in the industry",
-        "pos": "adjective"
-      },
-      "independence": {
-        "meaning": "freedom from the control or influence of other countries or external forces",
-        "pos": "noun"
-      },
-      "vulnerability": {
-        "meaning": "the state of being exposed to the possibility of being attacked or harmed",
-        "pos": "noun"
-      },
-      "utilizing": {
-        "meaning": "making practical and effective use of available resources to achieve a goal",
-        "pos": "verb"
-      },
-      "optimize": {
-        "meaning": "making something as effective and functional as humanly possible under given conditions",
-        "pos": "verb"
-      },
-      "observers": {
-        "meaning": "people who watch or monitor a situation closely without necessarily interfering directly",
-        "pos": "noun"
-      },
-      "deployment": {
-        "meaning": "the movement and arrangement of equipment into position for immediate active use",
-        "pos": "noun"
-      },
-      "adoption": {
-        "meaning": "the act of taking up and starting to use a new idea method or product",
-        "pos": "noun"
-      },
-      "ecosystem": {
-        "meaning": "a complex network of interconnected businesses operating together in a shared market space",
-        "pos": "noun"
-      },
-      "collaboration": {
-        "meaning": "the action of working with someone else to produce something or achieve a shared objective",
-        "pos": "noun"
-      },
-      "agile": {
-        "meaning": "able to move and react quickly and easily in a fast-changing business environment",
-        "pos": "adjective"
-      },
-      "initiatives": {
-        "meaning": "new plans or processes intended to solve a specific problem or improve a situation",
-        "pos": "noun"
-      },
-      "secure": {
-        "meaning": "to succeed in getting something desirable through careful effort and planning",
-        "pos": "verb"
-      },
-      "competitive": {
-        "meaning": "having a strong desire to be more successful than everyone else in the same field",
-        "pos": "adjective"
-      },
-      "developments": {
-        "meaning": "recent events or changes that create a new situation or alter an existing trend",
-        "pos": "noun"
-      },
-      "closely": {
-        "meaning": "in a careful and thorough manner paying attention to every detail of the process",
-        "pos": "adverb"
-      },
-      "potential": {
-        "meaning": "having the capacity to develop into something future-oriented and highly successful",
-        "pos": "noun"
-      },
-      "commercial": {
-        "meaning": "concerned with or engaged in making financial profit from operations and products",
-        "pos": "adjective"
-      }
-    },
-    "questions": [
-      "How many servers powered by the local startup did SK Telecom deploy?",
-      "What does the glossary definition for 'infrastructure' state?",
-      "Why is developing domestic AI chip capabilities considered crucial for major telecom operators?"
-    ],
-    "modelAnswers": [
-      "SK Telecom deployed 40 servers powered by the local semiconductor startup Rebellions.",
-      "It defines infrastructure as the basic physical systems and structures needed for a business or society to function properly.",
-      "Developing domestic capabilities reduces reliance on foreign hardware, protects against supply chain vulnerabilities, and secures technological independence."
-    ]
-  },
-  {
-    "id": "kr-2026-12-08-2",
-    "date": "2026-12-08",
-    "rank": 8,
-    "category": "korea",
-    "reads": "Korea #2",
-    "hook": "대구의 AI 허브 도약 가능성을 강조한 대한상공회의소 회장의 행보를 살펴봅니다.",
-    "url": "https://www.koreatimes.co.kr/business/tech-science/20261208/biz-lobby-group-chief-highlights-daegus-potential-for-ai-hub",
-    "title": "Business Leader Highlights Daegu for AI Hub",
-    "source": "Daybreak Wire (based on Korean business press)",
-    "passage": "The leader of Korea's premier business advocacy group recently visited the southeastern city. He highlighted the significant potential for turning the region into a major artificial intelligence hub. Substantial private investment will be required to establish the necessary digital facilities there. Local authorities are eager to attract technology firms to boost regional economic growth. Decentralizing tech industries helps reduce the heavy demographic concentration currently centered around the capital. Business leaders believe that regional innovation centers can foster fresh startup ecosystems across provinces. Creating specialized talent pools remains a top priority for sustainable industrial transformation. Municipal governments are offering various tax incentives to lure competitive corporations southward. Cooperation between national policymakers and corporate executives will determine the ultimate success of this vision.",
-    "sentences": [
-      {
-        "en": "The leader of Korea's premier business advocacy group recently visited the southeastern city.",
-        "ko": "한국 최고의 기업 이익 단체 수장이 최근 남동부 도시를 방문했습니다."
-      },
-      {
-        "en": "He highlighted the significant potential for turning the region into a major artificial intelligence hub.",
-        "ko": "그는 이 지역을 주요 인공지능 허브로 바꿀 수 있는 상당한 잠재력을 강조했습니다."
-      },
-      {
-        "en": "Substantial private investment will be required to establish the necessary digital facilities there.",
-        "ko": "그곳에 필요한 디지털 시설을 구축하려면 상당한 민간 투자가 필요할 것입니다."
-      },
-      {
-        "en": "Local authorities are eager to attract technology firms to boost regional economic growth.",
-        "ko": "지자체들은 지역 경제 성장을 촉진하기 위해 기술 기업들을 유치하는 데 열심입니다."
-      },
-      {
-        "en": "Decentralizing tech industries helps reduce the heavy demographic concentration currently centered around the capital.",
-        "ko": "기술 산업의 지방 분산은 현재 수도권에 집중된 과도한 인구 밀집을 줄이는 데 도움이 됩니다."
-      },
-      {
-        "en": "Business leaders believe that regional innovation centers can foster fresh startup ecosystems across provinces.",
-        "ko": "기업 지도자들은 지역 혁신 센터가 전국의 시도에 걸쳐 새로운 스타트업 생태계를 육성할 수 있다고 믿습니다."
-      },
-      {
-        "en": "Creating specialized talent pools remains a top priority for sustainable industrial transformation.",
-        "ko": "전문 인력 풀을 조성하는 것은 지속 가능한 산업 전환을 위한 최우선 과제로 남아 있습니다."
-      },
-      {
-        "en": "Municipal governments are offering various tax incentives to lure competitive corporations southward.",
-        "ko": "시 정부들은 경쟁력 있는 기업들을 남쪽으로 끌어들이기 위해 다양한 세제 혜택을 제공하고 있습니다."
-      },
-      {
-        "en": "Cooperation between national policymakers and corporate executives will determine the ultimate success of this vision.",
-        "ko": "국가 정책 입안자와 기업 임원 간의 협력이 이 비전의 최종 성공을 결정할 것입니다."
-      }
-    ],
-    "glossary": {
-      "premier": {
-        "meaning": "first in importance status or quality among all similar organizations in the country",
-        "pos": "adjective"
-      },
-      "advocacy": {
-        "meaning": "public support for or recommendation of a particular cause or policy",
-        "pos": "noun"
-      },
-      "significant": {
-        "meaning": "sufficiently great or important to be worthy of attention by decision makers",
-        "pos": "adjective"
-      },
-      "substantial": {
-        "meaning": "of considerable importance size or value in financial and economic terms",
-        "pos": "adjective"
-      },
-      "establish": {
-        "meaning": "to set up an organization or permanent institution with clear operational goals",
-        "pos": "verb"
-      },
-      "authorities": {
-        "meaning": "the organizations or people having official power to make and enforce laws",
-        "pos": "noun"
-      },
-      "decentralizing": {
-        "meaning": "transferring authority or industry away from a central administrative location",
-        "pos": "verb"
-      },
-      "demographic": {
-        "meaning": "relating to the structure and statistical characteristics of human populations",
-        "pos": "adjective"
-      },
-      "concentration": {
-        "meaning": "the action or process of focusing people or resources in a single dense location",
-        "pos": "noun"
-      },
-      "centered": {
-        "meaning": "having a specified point as the main focus of interest or activity",
-        "pos": "adjective"
-      },
-      "innovation": {
-        "meaning": "the creation and implementation of completely new ideas methods or advanced products",
-        "pos": "noun"
-      },
-      "foster": {
-        "meaning": "to encourage or promote the development of something positive over time",
-        "pos": "verb"
-      },
-      "provinces": {
-        "meaning": "the administrative divisions of a country outside the main metropolitan center",
-        "pos": "noun"
-      },
-      "specialized": {
-        "meaning": "concentrating on a particular small area of subject matter or professional skill",
-        "pos": "adjective"
-      },
-      "transformation": {
-        "meaning": "a thorough or dramatic change in the form or appearance of an industry",
-        "pos": "noun"
-      },
-      "incentives": {
-        "meaning": "things that motivate or encourage someone to do something specific or invest money",
-        "pos": "noun"
-      },
-      "lure": {
-        "meaning": "to tempt or persuade a person or firm to do something by offering rewards",
-        "pos": "verb"
-      },
-      "corporations": {
-        "meaning": "large legal business entities authorized to act as a single recognized unit",
-        "pos": "noun"
-      },
-      "policymakers": {
-        "meaning": "people responsible for making laws and defining government economic strategies",
-        "pos": "noun"
-      },
-      "ultimate": {
-        "meaning": "happening at the end of a long process as the final conclusive result",
-        "pos": "adjective"
-      }
-    },
-    "questions": [
-      "Which city was highlighted as a potential AI hub by the business lobby chief?",
-      "What does the glossary definition for 'foster' state?",
-      "Why is decentralizing technology industries away from Seoul important for balanced national growth?"
-    ],
-    "modelAnswers": [
-      "The southeastern city of Daegu was highlighted as a potential AI hub.",
-      "It defines foster as to encourage or promote the development of something positive over time.",
-      "Decentralizing tech helps relieve overcrowding in the capital, distributes economic benefits evenly, and stimulates provincial startup ecosystems."
-    ]
-  },
-  {
-    "id": "kr-2026-12-08-3",
-    "date": "2026-12-08",
-    "rank": 9,
-    "category": "korea",
-    "reads": "Korea #3",
-    "hook": "외국인 관광객 수요 증가로 한국 약점에 K-뷰티 입점이 확대되는 트렌드입니다.",
-    "url": "https://www.koreatimes.co.kr/business/companies/20261208/medicube-brings-more-k-beauty-products-to-korean-pharmacies-as-tourist-demand-grows",
-    "title": "K-Beauty Expands into Local Pharmacies",
-    "source": "Daybreak Wire (based on Korean business press)",
-    "passage": "Foreign tourists visiting local pharmacies now seek popular skincare items in record numbers. A leading Korean cosmetics brand is rapidly expanding its retail footprint nationwide. Management plans to distribute products to roughly one hundred stores this month alone. This physical expansion targets tourists who prefer convenient shopping during city tours. Pharmacies offer trusted authenticity which appeals greatly to overseas beauty shoppers. Traditional retail channels face fierce competition from agile wellness and health outlets. Brand owners continuously adapt their distribution strategy to capture shifting consumer habits. Strong international interest translates into steady offline revenue growth for domestic companies. Industry experts forecast that pharmaceutical retail partnerships will become a new growth engine.",
-    "sentences": [
-      {
-        "en": "Foreign tourists visiting local pharmacies now seek popular skincare items in record numbers.",
-        "ko": "지역 약국을 찾는 외국인 관광객들이 이제 기록적인 숫자로 인기 스킨케어 제품을 찾고 있습니다."
-      },
-      {
-        "en": "A leading Korean cosmetics brand is rapidly expanding its retail footprint nationwide.",
-        "ko": "선도적인 한국 화장품 브랜드가 전국적으로 소매 거점을 빠르게 확장하고 있습니다."
-      },
-      {
-        "en": "Management plans to distribute products to roughly one hundred stores this month alone.",
-        "ko": "경영진은 이달에만 약 100개 매장에 제품을 유통할 계획입니다."
-      },
-      {
-        "en": "This physical expansion targets tourists who prefer convenient shopping during city tours.",
-        "ko": "이번 오프라인 확장은 도시 투어 중 편리한 쇼핑을 선호하는 관광객들을 겨냥합니다."
-      },
-      {
-        "en": "Pharmacies offer trusted authenticity which appeals greatly to overseas beauty shoppers.",
-        "ko": "약국은 해외 뷰티 쇼퍼들에게 크게 어필하는 신뢰할 수 있는 진품성을 제공합니다."
-      },
-      {
-        "en": "Traditional retail channels face fierce competition from agile wellness and health outlets.",
-        "ko": "전통적인 유통 채널들은 민첩한 헬스앤뷰티 매장들과의 치열한 경쟁에 직면해 있습니다."
-      },
-      {
-        "en": "Brand owners continuously adapt their distribution strategy to capture shifting consumer habits.",
-        "ko": "브랜드 소유자들은 변화하는 소비자 습관을 포착하기 위해 유통 전략을 지속적으로 조정합니다."
-      },
-      {
-        "en": "Strong international interest translates into steady offline revenue growth for domestic companies.",
-        "ko": "높은 국제적 관심은 국내 기업들의 꾸준한 오프라인 매출 성장으로 이어집니다."
-      },
-      {
-        "en": "Industry experts forecast that pharmaceutical retail partnerships will become a new growth engine.",
-        "ko": "업계 전문가들은 제약 소매 파트너십이 새로운 성장 동력이 될 것으로 전망합니다."
-      }
-    ],
-    "glossary": {
-      "skincare": {
-        "meaning": "the range of practices that support skin integrity enhance its appearance and relieve conditions",
-        "pos": "noun"
-      },
-      "cosmetics": {
-        "meaning": "substances or products used to enhance or alter the appearance of the human face and body",
-        "pos": "noun"
-      },
-      "footprint": {
-        "meaning": "the amount of space or physical presence that a business occupies in the market",
-        "pos": "noun"
-      },
-      "distribute": {
-        "meaning": "to supply goods to a network of commercial stores for retail sale to the public",
-        "pos": "verb"
-      },
-      "roughly": {
-        "meaning": "approximately but not exactly or with complete precision in terms of numbers",
-        "pos": "adverb"
-      },
-      "convenient": {
-        "meaning": "fitting in well with a person's needs activities and plans without causing trouble",
-        "pos": "adjective"
-      },
-      "authenticity": {
-        "meaning": "the quality of being genuine and true rather than a fake or inferior copy",
-        "pos": "noun"
-      },
-      "appeals": {
-        "meaning": "to be deeply attractive and interesting to a specific group of prospective buyers",
-        "pos": "verb"
-      },
-      "shoppers": {
-        "meaning": "people who visit retail stores or websites to purchase various consumer goods",
-        "pos": "noun"
-      },
-      "channels": {
-        "meaning": "the distinct paths or methods through which products flow from makers to buyers",
-        "pos": "noun"
-      },
-      "fierce": {
-        "meaning": "showing a heartfelt and aggressive intensity that creates severe business rivalry",
-        "pos": "adjective"
-      },
-      "adapt": {
-        "meaning": "to adjust or modify operational strategies in response to new environmental conditions",
-        "pos": "verb"
-      },
-      "strategy": {
-        "meaning": "a careful plan or method designed to achieve a long-term commercial objective",
-        "pos": "noun"
-      },
-      "capture": {
-        "meaning": "to succeed in gaining control of market share or consumer attention effectively",
-        "pos": "verb"
-      },
-      "shifting": {
-        "meaning": "changing direction or focus gradually over time as market trends evolve",
-        "pos": "adjective"
-      },
-      "translates": {
-        "meaning": "to express or convert one form of value or energy into another outcome",
-        "pos": "verb"
-      },
-      "steady": {
-        "meaning": "firmly fixed in position or showing constant regular progress without sudden drops",
-        "pos": "adjective"
-      },
-      "forecast": {
-        "meaning": "to predict or estimate a future trend or business result based on current data",
-        "pos": "verb"
-      },
-      "pharmaceutical": {
-        "meaning": "connected with the manufacturing and selling of medical drugs and related items",
-        "pos": "adjective"
-      },
-      "partnerships": {
-        "meaning": "commercial relationships formed between two or more business entities for mutual benefit",
-        "pos": "noun"
-      }
-    },
-    "questions": [
-      "How many pharmacy locations is Medicube expanding to nationwide this month?",
-      "What does the glossary definition for 'authenticity' state?",
-      "Why are K-beauty brands increasingly targeting local pharmacies alongside traditional cosmetics shops?"
-    ],
-    "modelAnswers": [
-      "Medicube is expanding its pharmacy distribution network to around 100 locations nationwide.",
-      "It defines authenticity as the quality of being genuine and true rather than a fake or inferior copy.",
-      "Pharmacies capitalize on rising tourist foot traffic and provide a trusted environment that assures shoppers of product genuineness."
     ]
   }
 ]
